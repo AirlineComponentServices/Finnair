@@ -1,0 +1,31 @@
+kind = "slides"
+previewPath = "/acs-ba-presentation/"
+title = "ACS British Airways Presentation"
+version = "1.0.0"
+id = "artifacts/acs-ba-presentation"
+router = "path"
+
+[[integratedSkills]]
+name = "slides"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/acs-ba-presentation/" ]
+localPort = 23798
+
+[services.development]
+run = "pnpm --filter @workspace/acs-ba-presentation run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/acs-ba-presentation", "run", "build" ]
+publicDir = "artifacts/acs-ba-presentation/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "23798"
+BASE_PATH = "/acs-ba-presentation/"
