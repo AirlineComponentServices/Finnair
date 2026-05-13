@@ -139,7 +139,7 @@ export default function Slide12InventoryPortal() {
                     <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "1vw", color: "#FFFFFF", fontWeight: 600 }}>Tailored BA View</div>
                     <div style={{ padding: "0.2vh 0.6vw", border: "0.1vw solid rgba(125,211,252,0.5)", fontSize: "0.6vw", color: "#7DD3FC", letterSpacing: "0.08vw" }}>IN PROGRESS</div>
                   </div>
-                  <div style={{ fontSize: "0.82vw", color: "rgba(224,242,254,0.75)", lineHeight: 1.55 }}>BA account being configured to display only relevant stock for your specific fleet — reducing noise and improving efficiency.</div>
+                  <div style={{ fontSize: "0.82vw", color: "rgba(224,242,254,0.75)", lineHeight: 1.55 }}>BA account being configured to display only relevant stock for your specific fleet.</div>
                 </div>
               </div>
 
