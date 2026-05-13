@@ -67,7 +67,7 @@ export default function Slide01Cover() {
       </div>
 
       {/* ACS Logo */}
-      <img src={import.meta.env.BASE_URL + "acs-logo.png"} alt="ACS" style={{ position: "absolute", top: "4vh", right: "4vw", height: "8vh", opacity: 0.9 }} />
+      <img src={import.meta.env.BASE_URL + "acs-logo.png"} alt="ACS" style={{ position: "absolute", top: "4vh", right: "4vw", height: "16vh", opacity: 0.9 }} />
 
       {/* Main content area */}
       <div
