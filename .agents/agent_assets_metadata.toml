@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "QBPSSpIW8kiXsX9nbW7Bw"
+uri = "file://.local/outputs/ACS-British-Airways-Presentation.pdf"
+type = "pdf"
+title = "ACS British Airways Presentation (PDF)"
