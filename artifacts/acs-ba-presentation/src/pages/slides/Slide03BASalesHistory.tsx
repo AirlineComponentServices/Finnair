@@ -35,6 +35,9 @@ export default function Slide03BASalesHistory() {
         <span>|</span>
       </div>
 
+      {/* ACS Logo */}
+      <img src="/acs-logo.png" alt="ACS" style={{ position: "absolute", bottom: "4vh", left: "4vw", height: "7vh", opacity: 0.85 }} />
+
       {/* Content */}
       <div style={{ position: "absolute", top: "14vh", left: "8vw", width: "84vw", height: "74vh", display: "flex", flexDirection: "column", boxSizing: "border-box" }}>
 

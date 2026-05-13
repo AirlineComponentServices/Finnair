@@ -37,6 +37,9 @@ export default function Slide08OutboardFlaps() {
         <div style={{ color: "rgba(224,242,254,0.5)", marginTop: "0.3vh" }}>ATA: 27-50</div>
       </div>
 
+      {/* ACS Logo */}
+      <img src="/acs-logo.png" alt="ACS" style={{ position: "absolute", bottom: "4vh", left: "4vw", height: "7vh", opacity: 0.85 }} />
+
       <div style={{ position: "absolute", top: "14vh", left: "8vw", width: "84vw", height: "74vh", display: "flex", flexDirection: "column", boxSizing: "border-box" }}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", marginBottom: "3vh", borderBottom: "0.1vh solid rgba(125,211,252,0.3)", paddingBottom: "2vh" }}>
           <div>
