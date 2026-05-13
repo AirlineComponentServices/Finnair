@@ -46,5 +46,13 @@
                 "title": "Traceability — Why This Helps BA",
                 "description": "7 operational benefits of ACS traceability for British Airways",
                 "speakerNotes": ""
+        },
+        {
+                "id": "a1b2c3d4-0012-4e5f-8a9b-c0d1e2f30012",
+                "position": 7,
+                "filepath": "src/pages/slides/Slide12InventoryPortal.tsx",
+                "title": "ACS Inventory Portal",
+                "description": "BA portal access across Gatwick, Heathrow and Glasgow — live stock, smart search, tailored account",
+                "speakerNotes": ""
         }
 ]
