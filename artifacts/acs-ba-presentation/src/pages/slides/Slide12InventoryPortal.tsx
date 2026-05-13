@@ -1,4 +1,4 @@
-import portalImg from "@assets/image_1778685739670.png";
+import portalImg from "@assets/Untitled_design_(5)_1778686393924.png";
 
 const BP_BG: React.CSSProperties = {
   width: "100vw",
