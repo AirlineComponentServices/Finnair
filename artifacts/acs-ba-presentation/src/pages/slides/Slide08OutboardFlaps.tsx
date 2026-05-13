@@ -34,7 +34,7 @@ export default function Slide08OutboardFlaps() {
 
       <div style={{ position: "absolute", top: "6vh", right: "5vw", fontSize: "0.75vw", color: "#7DD3FC", letterSpacing: "0.12vw", textAlign: "right" }}>
         <div>PART CLASS: HIGH-LIFT DEVICE</div>
-        <div style={{ color: "rgba(224,242,254,0.5)", marginTop: "0.3vh" }}>ATA: 27-50</div>
+        <div style={{ color: "rgba(224,242,254,0.5)", marginTop: "0.3vh" }}>ATA: 57</div>
       </div>
 
       {/* ACS Logo */}

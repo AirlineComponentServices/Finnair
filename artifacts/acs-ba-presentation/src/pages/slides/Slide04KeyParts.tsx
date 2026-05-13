@@ -16,8 +16,8 @@ const parts = [
   { num: "01", title: "Elevators", ata: "ATA 55-20", class: "Flight Control Surface" },
   { num: "02", title: "Rudders", ata: "ATA 55-40", class: "Flight Control Surface" },
   { num: "03", title: "Pylon Fairings", ata: "ATA 54-50", class: "Nacelle / Structure" },
-  { num: "04", title: "Inboard Flaps", ata: "ATA 27-50", class: "High-Lift Device" },
-  { num: "05", title: "Outboard Flaps", ata: "ATA 27-50", class: "High-Lift Device" },
+  { num: "04", title: "Inboard Flaps", ata: "ATA 57", class: "High-Lift Device" },
+  { num: "05", title: "Outboard Flaps", ata: "ATA 57", class: "High-Lift Device" },
 ];
 
 export default function Slide04KeyParts() {
