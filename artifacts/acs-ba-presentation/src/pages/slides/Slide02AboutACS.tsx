@@ -96,7 +96,7 @@ export default function Slide02AboutACS() {
                 </div>
                 <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", borderBottom: "0.1vw dashed rgba(125,211,252,0.2)", paddingBottom: "1.5vh" }}>
                   <span style={{ fontSize: "0.85vw", color: "rgba(224,242,254,0.65)", letterSpacing: "0.08vw" }}>ACTIVE AIRLINE CLIENTS</span>
-                  <span style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "2.2vw", color: "#FFFFFF", fontWeight: 700 }}>296</span>
+                  <span style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "2.2vw", color: "#FFFFFF", fontWeight: 700 }}>160</span>
                 </div>
                 <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline" }}>
                   <span style={{ fontSize: "0.85vw", color: "rgba(224,242,254,0.65)", letterSpacing: "0.08vw" }}>APPROVALS HELD</span>
