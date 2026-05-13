@@ -36,7 +36,7 @@ export default function Slide02AboutACS() {
       </div>
 
       {/* ACS Logo */}
-      <img src="/acs-logo.png" alt="ACS" style={{ position: "absolute", top: "4vh", right: "4vw", height: "7vh", opacity: 0.85 }} />
+      <img src={import.meta.env.BASE_URL + "acs-logo.png"} alt="ACS" style={{ position: "absolute", top: "4vh", right: "4vw", height: "7vh", opacity: 0.85 }} />
 
       {/* Content area */}
       <div style={{ position: "absolute", top: "14vh", left: "8vw", width: "84vw", height: "74vh", display: "flex", flexDirection: "column", boxSizing: "border-box" }}>
