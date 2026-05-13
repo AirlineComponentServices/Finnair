@@ -29,13 +29,11 @@ export default function Slide11TraceabilityBA() {
       <div style={{ position: "absolute", top: "2vh", left: "2vw", right: "2vw", bottom: "2vh", border: "0.2vw solid #7DD3FC", boxSizing: "border-box" }}>
         <div style={{ position: "absolute", top: "1vh", left: "1vw", right: "1vw", bottom: "1vh", border: "0.1vw dashed rgba(125,211,252,0.4)", boxSizing: "border-box" }} />
       </div>
-
       {/* Crosshairs */}
       <div style={{ position: "absolute", top: "10vh", left: "10vw", width: "2vw", height: "0.1vh", backgroundColor: "#7DD3FC" }} />
       <div style={{ position: "absolute", top: "calc(10vh - 1vw)", left: "10.95vw", width: "0.1vw", height: "2vw", backgroundColor: "#7DD3FC" }} />
       <div style={{ position: "absolute", bottom: "10vh", right: "10vw", width: "2vw", height: "0.1vh", backgroundColor: "#7DD3FC" }} />
       <div style={{ position: "absolute", bottom: "calc(10vh - 1vw)", right: "10.95vw", width: "0.1vw", height: "2vw", backgroundColor: "#7DD3FC" }} />
-
       {/* Top dimension marker */}
       <div style={{ position: "absolute", top: "4vh", left: "50vw", transform: "translateX(-50%)", fontSize: "0.8vw", color: "#7DD3FC", display: "flex", alignItems: "center", gap: "1vw", letterSpacing: "0.15vw" }}>
         <span>|</span>
@@ -44,10 +42,8 @@ export default function Slide11TraceabilityBA() {
         <span style={{ borderTop: "0.1vh solid #7DD3FC", width: "10vw" }} />
         <span>|</span>
       </div>
-
       {/* ACS Logo */}
       <img src={import.meta.env.BASE_URL + "acs-logo.png"} alt="ACS" style={{ position: "absolute", top: "4vh", right: "4vw", height: "7vh", opacity: 0.85 }} />
-
       {/* Content */}
       <div style={{ position: "absolute", top: "14vh", left: "8vw", width: "84vw", height: "74vh", display: "flex", flexDirection: "column", boxSizing: "border-box" }}>
 
@@ -56,7 +52,7 @@ export default function Slide11TraceabilityBA() {
           <div>
             <h2 style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "3.6vw", fontWeight: 700, margin: 0, textTransform: "uppercase", letterSpacing: "-0.1vw", color: "#FFFFFF", textShadow: "0.1vw 0.1vw 0 rgba(125,211,252,0.2)", lineHeight: 1.1 }}>
               Traceability —<br />
-              <span style={{ color: "#7DD3FC" }}>Why This Helps BA</span>
+              <span style={{ color: "#7DD3FC" }}>Why This Helps our airline customers</span>
             </h2>
           </div>
           <div style={{ textAlign: "right", fontSize: "0.78vw", color: "rgba(224,242,254,0.6)", letterSpacing: "0.1vw" }}>
