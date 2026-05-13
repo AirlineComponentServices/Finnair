@@ -61,9 +61,6 @@ export default function Slide12InventoryPortal() {
           {/* Left — portal screenshot */}
           <div style={{ flex: 1.45, display: "flex", flexDirection: "column", gap: "1.2vh", minHeight: 0 }}>
             <div style={{ border: "0.1vw solid rgba(125,211,252,0.4)", overflow: "hidden", flex: 1, position: "relative" }}>
-              <div style={{ position: "absolute", top: 0, left: 0, right: 0, padding: "0.5vh 1vw", backgroundColor: "rgba(125,211,252,0.1)", borderBottom: "0.1vw solid rgba(125,211,252,0.3)", fontSize: "0.68vw", color: "#7DD3FC", letterSpacing: "0.1vw", zIndex: 1 }}>
-                LIVE VIEW — ACS GLOBAL INVENTORY PORTAL
-              </div>
               <img
                 src={portalImg}
                 alt="ACS Global Inventory Portal"
