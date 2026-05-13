@@ -19,13 +19,11 @@ export default function Slide02AboutACS() {
       <div style={{ position: "absolute", top: "2vh", left: "2vw", right: "2vw", bottom: "2vh", border: "0.2vw solid #7DD3FC", boxSizing: "border-box" }}>
         <div style={{ position: "absolute", top: "1vh", left: "1vw", right: "1vw", bottom: "1vh", border: "0.1vw dashed rgba(125,211,252,0.4)", boxSizing: "border-box" }} />
       </div>
-
       {/* Crosshairs */}
       <div style={{ position: "absolute", top: "10vh", left: "10vw", width: "2vw", height: "0.1vh", backgroundColor: "#7DD3FC" }} />
       <div style={{ position: "absolute", top: "calc(10vh - 1vw)", left: "10.95vw", width: "0.1vw", height: "2vw", backgroundColor: "#7DD3FC" }} />
       <div style={{ position: "absolute", bottom: "10vh", right: "10vw", width: "2vw", height: "0.1vh", backgroundColor: "#7DD3FC" }} />
       <div style={{ position: "absolute", bottom: "calc(10vh - 1vw)", right: "10.95vw", width: "0.1vw", height: "2vw", backgroundColor: "#7DD3FC" }} />
-
       {/* Top dimension marker */}
       <div style={{ position: "absolute", top: "4vh", left: "50vw", transform: "translateX(-50%)", fontSize: "0.8vw", color: "#7DD3FC", display: "flex", alignItems: "center", gap: "1vw", letterSpacing: "0.15vw" }}>
         <span>|</span>
@@ -34,10 +32,8 @@ export default function Slide02AboutACS() {
         <span style={{ borderTop: "0.1vh solid #7DD3FC", width: "10vw" }} />
         <span>|</span>
       </div>
-
       {/* ACS Logo */}
       <img src={import.meta.env.BASE_URL + "acs-logo.png"} alt="ACS" style={{ position: "absolute", top: "4vh", right: "4vw", height: "7vh", opacity: 0.85 }} />
-
       {/* Content area */}
       <div style={{ position: "absolute", top: "14vh", left: "8vw", width: "84vw", height: "74vh", display: "flex", flexDirection: "column", boxSizing: "border-box" }}>
 
@@ -92,7 +88,7 @@ export default function Slide02AboutACS() {
               <div style={{ padding: "1.5vw 1.5vw 1.5vw 1.5vw", display: "flex", flexDirection: "column", gap: "2.2vh" }}>
                 <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", borderBottom: "0.1vw dashed rgba(125,211,252,0.2)", paddingBottom: "1.5vh" }}>
                   <span style={{ fontSize: "0.85vw", color: "rgba(224,242,254,0.65)", letterSpacing: "0.08vw" }}>YEARS IN OPERATION</span>
-                  <span style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "2.2vw", color: "#FFFFFF", fontWeight: 700 }}>TBC</span>
+                  <span style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "2.2vw", color: "#FFFFFF", fontWeight: 700 }}>20+</span>
                 </div>
                 <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", borderBottom: "0.1vw dashed rgba(125,211,252,0.2)", paddingBottom: "1.5vh" }}>
                   <span style={{ fontSize: "0.85vw", color: "rgba(224,242,254,0.65)", letterSpacing: "0.08vw" }}>COMPONENT TYPES STOCKED</span>
@@ -118,7 +114,6 @@ export default function Slide02AboutACS() {
           <div style={{ fontSize: "0.75vw", color: "rgba(224,242,254,0.5)", letterSpacing: "0.1vw" }}>SHEET: 02/08</div>
         </div>
       </div>
-
     </div>
   );
 }
