@@ -66,21 +66,21 @@ export default function Slide02AboutACS() {
               <div style={{ position: "absolute", left: 0, top: 0, width: "0.25vw", height: "100%", backgroundColor: "#7DD3FC" }} />
               <h3 style={{ fontSize: "1.3vw", color: "#FFFFFF", margin: "0 0 0.8vh 0", fontFamily: "'Space Grotesk', sans-serif", letterSpacing: "0.02vw" }}>Who We Are</h3>
               <p style={{ fontSize: "1.05vw", color: "rgba(224,242,254,0.8)", lineHeight: 1.65, margin: 0 }}>
-                Airline Component Services Ltd. (ACS) is a specialist MRO supplier of aircraft structural components, delivering high-quality, airworthy parts to operators and MRO facilities worldwide.
+                Specialist stockists of rotable flight controls and structural components for Airbus and Boeing aircraft. ACS provides expert technical knowledge and an extensive inventory available on exchange, loan, or outright sale.
               </p>
             </div>
             <div style={{ position: "relative", paddingLeft: "2vw" }}>
               <div style={{ position: "absolute", left: 0, top: 0, width: "0.25vw", height: "100%", backgroundColor: "rgba(125,211,252,0.4)" }} />
-              <h3 style={{ fontSize: "1.3vw", color: "#FFFFFF", margin: "0 0 0.8vh 0", fontFamily: "'Space Grotesk', sans-serif", letterSpacing: "0.02vw" }}>Capabilities</h3>
+              <h3 style={{ fontSize: "1.3vw", color: "#FFFFFF", margin: "0 0 0.8vh 0", fontFamily: "'Space Grotesk', sans-serif", letterSpacing: "0.02vw" }}>Global Reach</h3>
               <p style={{ fontSize: "1.05vw", color: "rgba(224,242,254,0.8)", lineHeight: 1.65, margin: 0 }}>
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum ornare libero sit amet felis fermentum, vitae fringilla ligula pulvinar. Capabilities detail to be provided.
+                Serviceable inventory held in strategic locations across the UK, Europe, Middle East, USA, and Asia — enabling prompt delivery and support to customers worldwide. Decades of industry experience underpin a reputation built on trust, reliability, and proven expertise.
               </p>
             </div>
             <div style={{ position: "relative", paddingLeft: "2vw" }}>
               <div style={{ position: "absolute", left: 0, top: 0, width: "0.25vw", height: "100%", backgroundColor: "rgba(125,211,252,0.4)" }} />
-              <h3 style={{ fontSize: "1.3vw", color: "#FFFFFF", margin: "0 0 0.8vh 0", fontFamily: "'Space Grotesk', sans-serif", letterSpacing: "0.02vw" }}>Approvals & Certifications</h3>
+              <h3 style={{ fontSize: "1.3vw", color: "#FFFFFF", margin: "0 0 0.8vh 0", fontFamily: "'Space Grotesk', sans-serif", letterSpacing: "0.02vw" }}>Quality & Approvals</h3>
               <p style={{ fontSize: "1.05vw", color: "rgba(224,242,254,0.8)", lineHeight: 1.65, margin: 0 }}>
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Certifications and regulatory approvals detail to be provided.
+                Our quality management system is approved to ISO 9001:2015 and ASA 100 standards, reflecting our commitment to the highest standards across every aspect of the business.
               </p>
             </div>
           </div>
@@ -104,7 +104,7 @@ export default function Slide02AboutACS() {
                 </div>
                 <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline" }}>
                   <span style={{ fontSize: "0.85vw", color: "rgba(224,242,254,0.65)", letterSpacing: "0.08vw" }}>APPROVALS HELD</span>
-                  <span style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "2.2vw", color: "#FFFFFF", fontWeight: 700 }}>TBC</span>
+                  <span style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "1.1vw", color: "#FFFFFF", fontWeight: 700, textAlign: "right" }}>ISO 9001:2015<br />ASA 100</span>
                 </div>
               </div>
             </div>
