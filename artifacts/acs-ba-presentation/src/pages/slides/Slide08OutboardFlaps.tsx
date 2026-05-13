@@ -104,10 +104,6 @@ export default function Slide08OutboardFlaps() {
         </div>
       </div>
 
-      <div style={{ position: "absolute", bottom: "4vh", right: "4vw", width: "16vw", height: "9vh", border: "0.1vw solid #7DD3FC", display: "flex", flexDirection: "column" }}>
-        <div style={{ flex: 1, borderBottom: "0.1vw solid #7DD3FC", display: "flex", alignItems: "center", paddingLeft: "0.6vw", fontSize: "0.7vw", letterSpacing: "0.08vw" }}>APPR: ______________</div>
-        <div style={{ flex: 1, display: "flex", alignItems: "center", paddingLeft: "0.6vw", fontSize: "0.7vw", letterSpacing: "0.08vw" }}>SCALE: NTS</div>
-      </div>
     </div>
   );
 }
