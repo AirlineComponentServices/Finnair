@@ -19,13 +19,11 @@ export default function Slide05TracePack() {
       <div style={{ position: "absolute", top: "2vh", left: "2vw", right: "2vw", bottom: "2vh", border: "0.2vw solid #7DD3FC", boxSizing: "border-box" }}>
         <div style={{ position: "absolute", top: "1vh", left: "1vw", right: "1vw", bottom: "1vh", border: "0.1vw dashed rgba(125,211,252,0.4)", boxSizing: "border-box" }} />
       </div>
-
       {/* Crosshairs */}
       <div style={{ position: "absolute", top: "10vh", left: "10vw", width: "2vw", height: "0.1vh", backgroundColor: "#7DD3FC" }} />
       <div style={{ position: "absolute", top: "calc(10vh - 1vw)", left: "10.95vw", width: "0.1vw", height: "2vw", backgroundColor: "#7DD3FC" }} />
       <div style={{ position: "absolute", bottom: "10vh", right: "10vw", width: "2vw", height: "0.1vh", backgroundColor: "#7DD3FC" }} />
       <div style={{ position: "absolute", bottom: "calc(10vh - 1vw)", right: "10.95vw", width: "0.1vw", height: "2vw", backgroundColor: "#7DD3FC" }} />
-
       {/* Top dimension marker */}
       <div style={{ position: "absolute", top: "4vh", left: "50vw", transform: "translateX(-50%)", fontSize: "0.8vw", color: "#7DD3FC", display: "flex", alignItems: "center", gap: "1vw", letterSpacing: "0.15vw" }}>
         <span>|</span>
@@ -34,10 +32,8 @@ export default function Slide05TracePack() {
         <span style={{ borderTop: "0.1vh solid #7DD3FC", width: "10vw" }} />
         <span>|</span>
       </div>
-
       {/* ACS Logo */}
       <img src={import.meta.env.BASE_URL + "acs-logo.png"} alt="ACS" crossOrigin="anonymous" style={{ position: "absolute", top: "4vh", right: "4vw", height: "16vh", opacity: 0.85 }} />
-
       {/* Content */}
       <div style={{ position: "absolute", top: "14vh", left: "8vw", width: "84vw", height: "74vh", display: "flex", flexDirection: "column", boxSizing: "border-box" }}>
 
@@ -85,9 +81,9 @@ export default function Slide05TracePack() {
           <div style={{ flex: 1, display: "flex", flexDirection: "column", gap: "2vh", minWidth: 0 }}>
 
             <div>
-              <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "2vw", color: "#FFFFFF", fontWeight: 700, lineHeight: 1.15, marginBottom: "1vh" }}>
-                A complete documentation package — one scan away.
-              </div>
+              <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "2vw", color: "#FFFFFF", fontWeight: 700, lineHeight: 1.15, marginBottom: "1vh" }}>A complete documentation package 
+              23-Apr-2026
+</div>
               <div style={{ fontSize: "1.05vw", color: "rgba(224,242,254,0.75)", lineHeight: 1.55 }}>
                 Every ACS sale ships with a full trace pack. This is the live example for a <span style={{ color: "#7DD3FC" }}>Flap</span> — exactly the format BA will receive.
               </div>
