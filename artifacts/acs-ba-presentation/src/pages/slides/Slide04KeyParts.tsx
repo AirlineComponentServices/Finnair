@@ -16,9 +16,7 @@ const parts = [
   { num: "01", title: "Elevators", ata: "ATA 55-20", class: "Flight Control Surface", qr: "qr-part-01.png" },
   { num: "02", title: "Rudders", ata: "ATA 55-40", class: "Flight Control Surface", qr: "qr-part-02.png" },
   { num: "03", title: "Pylon Fairings", ata: "ATA 54-50", class: "Nacelle / Structure", qr: "qr-part-03.png" },
-  { num: "04", title: "Inboard Flaps", ata: "ATA 57", class: "High-Lift Device", qr: "qr-part-04.png" },
-  { num: "05", title: "Outboard Flaps", ata: "ATA 57", class: "High-Lift Device", qr: "qr-part-05.png" },
-];
+].slice(0, 3);
 
 export default function Slide04KeyParts() {
   return (
@@ -56,7 +54,7 @@ export default function Slide04KeyParts() {
               Key Parts
             </h2>
             <div style={{ fontSize: "0.85vw", color: "#7DD3FC", letterSpacing: "0.12vw", marginTop: "0.8vh" }}>
-              FIG. 03 — AVAILABLE COMPONENTS FOR BRITISH AIRWAYS
+              FIG. 03 — AVAILABLE COMPONENTS FOR BRITISH AIRWAYS (1 OF 2)
             </div>
           </div>
           <div style={{ textAlign: "right", fontSize: "0.78vw", color: "rgba(224,242,254,0.6)", letterSpacing: "0.1vw" }}>
@@ -66,7 +64,7 @@ export default function Slide04KeyParts() {
         </div>
 
         {/* Parts grid */}
-        <div style={{ flex: 1, display: "flex", flexDirection: "column", gap: "1.2vh", justifyContent: "center" }}>
+        <div style={{ flex: 1, display: "flex", flexDirection: "column", gap: "1.5vh", justifyContent: "center" }}>
           {parts.map((part, i) => (
             <div
               key={i}
@@ -75,7 +73,7 @@ export default function Slide04KeyParts() {
                 alignItems: "center",
                 border: "0.1vw solid rgba(125,211,252,0.3)",
                 backgroundColor: i === 0 ? "rgba(125,211,252,0.07)" : "rgba(125,211,252,0.03)",
-                padding: "0.8vh 2vw",
+                padding: "1.2vh 2vw",
                 gap: "3vw",
                 position: "relative",
                 overflow: "hidden",
@@ -113,11 +111,11 @@ export default function Slide04KeyParts() {
               </div>
 
               {/* Per-part QR */}
-              <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "0.3vh", flexShrink: 0 }}>
-                <div style={{ padding: "0.3vw", backgroundColor: "#FFFFFF", border: "0.1vw solid #7DD3FC" }}>
-                  <img src={import.meta.env.BASE_URL + part.qr} alt={`${part.title} SV photos QR`} crossOrigin="anonymous" style={{ width: "6.5vh", height: "6.5vh", display: "block" }} />
+              <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "0.5vh", flexShrink: 0 }}>
+                <div style={{ padding: "0.5vw", backgroundColor: "#FFFFFF", border: "0.1vw solid #7DD3FC" }}>
+                  <img src={import.meta.env.BASE_URL + part.qr} alt={`${part.title} SV photos QR`} crossOrigin="anonymous" style={{ width: "11vh", height: "11vh", display: "block" }} />
                 </div>
-                <div style={{ fontSize: "0.55vw", color: "#7DD3FC", letterSpacing: "0.08vw" }}>SCAN — SV PHOTOS</div>
+                <div style={{ fontSize: "0.65vw", color: "#7DD3FC", letterSpacing: "0.1vw" }}>SCAN — SV PHOTOS</div>
               </div>
             </div>
           ))}
@@ -127,7 +125,7 @@ export default function Slide04KeyParts() {
         <div style={{ display: "flex", justifyContent: "space-between", borderTop: "0.1vh solid rgba(125,211,252,0.3)", paddingTop: "1.8vh", marginTop: "auto" }}>
           <div style={{ fontSize: "0.75vw", color: "rgba(224,242,254,0.5)", letterSpacing: "0.1vw" }}>DRAWN BY: AIRLINE COMPONENT SERVICES LTD.</div>
           <div style={{ fontSize: "0.75vw", color: "rgba(224,242,254,0.5)", letterSpacing: "0.1vw" }}>DATE: 2026</div>
-          <div style={{ fontSize: "0.75vw", color: "rgba(224,242,254,0.5)", letterSpacing: "0.1vw" }}>SHEET: 04/11</div>
+          <div style={{ fontSize: "0.75vw", color: "rgba(224,242,254,0.5)", letterSpacing: "0.1vw" }}>SHEET: 05/09</div>
         </div>
       </div>
     </div>
