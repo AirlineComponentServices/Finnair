@@ -14,7 +14,7 @@ export default function Slide13Thanks() {
     <div style={BP_BG}>
       {/* Background image — clean wing, no embedded text */}
       <img
-        src={import.meta.env.BASE_URL + "thanks-bg.png"}
+        src={import.meta.env.BASE_URL + "thanks-bg.png?v=2"}
         alt=""
         style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }}
       />
