@@ -75,7 +75,7 @@ export default function Slide13Thanks() {
       {/* Hero co-brand logo */}
       <div style={{ position: "absolute", top: "32vh", left: 0, right: 0, display: "flex", justifyContent: "center" }}>
         <img
-          src={import.meta.env.BASE_URL + "acs-ba-logo.png"}
+          src={import.meta.env.BASE_URL + "acs-ba-logo-v2.png"}
           alt="ACS x British Airways"
           style={{ height: "42vh", maxWidth: "92vw", objectFit: "contain", filter: "drop-shadow(0 0.5vh 1vh rgba(15,37,55,0.7))" }}
         />
