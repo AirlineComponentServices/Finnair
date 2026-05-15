@@ -35,7 +35,7 @@ const items = [
   {
     label: "BRITISH AIRWAYS MPD TASKS",
     title: "Maintenance Planning Document Compliance",
-    detail: "MPD tasks completed during repairs — including BA Elevator tip cap inspection and Flap internal inspection.",
+    detail: "MPD tasks completed during repairs — example: BA Elevator tip caps and internal inspection.",
   },
 ];
 
