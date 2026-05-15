@@ -24,8 +24,16 @@
                 "speakerNotes": ""
         },
         {
-                "id": "a1b2c3d4-0004-4e5f-8a9b-c0d1e2f30004",
+                "id": "a1b2c3d4-0005-4e5f-8a9b-c0d1e2f30005",
                 "position": 4,
+                "filepath": "src/pages/slides/Slide05TracePack.tsx",
+                "title": "Trace Pack Example",
+                "description": "Hero QR linking to the full Elevator IC10369 trace pack, with a list of what's inside",
+                "speakerNotes": ""
+        },
+        {
+                "id": "a1b2c3d4-0004-4e5f-8a9b-c0d1e2f30004",
+                "position": 5,
                 "filepath": "src/pages/slides/Slide04KeyParts.tsx",
                 "title": "Key Parts Overview",
                 "description": "All 5 interchangeable key parts listed on one slide",
@@ -33,7 +41,7 @@
         },
         {
                 "id": "a1b2c3d4-0010-4e5f-8a9b-c0d1e2f30010",
-                "position": 5,
+                "position": 6,
                 "filepath": "src/pages/slides/Slide10Traceability.tsx",
                 "title": "Traceability",
                 "description": "Industry-leading traceability: RCTDS, back to birth, return cores, MPD tasks",
@@ -41,7 +49,7 @@
         },
         {
                 "id": "a1b2c3d4-0011-4e5f-8a9b-c0d1e2f30011",
-                "position": 6,
+                "position": 7,
                 "filepath": "src/pages/slides/Slide11TraceabilityBA.tsx",
                 "title": "Traceability — Why This Helps BA",
                 "description": "7 operational benefits of ACS traceability for British Airways",
@@ -49,7 +57,7 @@
         },
         {
                 "id": "a1b2c3d4-0012-4e5f-8a9b-c0d1e2f30012",
-                "position": 7,
+                "position": 8,
                 "filepath": "src/pages/slides/Slide12InventoryPortal.tsx",
                 "title": "ACS Inventory Portal",
                 "description": "BA portal access across Gatwick, Heathrow and Glasgow — live stock, smart search, tailored account",
