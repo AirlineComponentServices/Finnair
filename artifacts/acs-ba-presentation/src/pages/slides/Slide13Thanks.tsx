@@ -96,7 +96,7 @@ export default function Slide13Thanks() {
           </div>
         </div>
 
-        <div style={{ fontSize: "0.85vw", color: "rgba(224,242,254,0.85)", letterSpacing: "0.2vw", marginTop: "1vh" }}>
+        <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "1.4vw", color: "#FFFFFF", letterSpacing: "0.25vw", marginTop: "1.2vh", fontWeight: 600 }}>
           GLOBAL INVENTORY  ·  TECHNICAL EXPERTISE  ·  AOG SUPPORT  ·  COMMITTED TO QUALITY
         </div>
       </div>
