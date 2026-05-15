@@ -13,11 +13,11 @@ const BP_BG: React.CSSProperties = {
 };
 
 const parts = [
-  { num: "01", title: "Elevators", ata: "ATA 55-20", class: "Flight Control Surface" },
-  { num: "02", title: "Rudders", ata: "ATA 55-40", class: "Flight Control Surface" },
-  { num: "03", title: "Pylon Fairings", ata: "ATA 54-50", class: "Nacelle / Structure" },
-  { num: "04", title: "Inboard Flaps", ata: "ATA 57", class: "High-Lift Device" },
-  { num: "05", title: "Outboard Flaps", ata: "ATA 57", class: "High-Lift Device" },
+  { num: "01", title: "Elevators", ata: "ATA 55-20", class: "Flight Control Surface", qr: "qr-part-01.png" },
+  { num: "02", title: "Rudders", ata: "ATA 55-40", class: "Flight Control Surface", qr: "qr-part-02.png" },
+  { num: "03", title: "Pylon Fairings", ata: "ATA 54-50", class: "Nacelle / Structure", qr: "qr-part-03.png" },
+  { num: "04", title: "Inboard Flaps", ata: "ATA 57", class: "High-Lift Device", qr: "qr-part-04.png" },
+  { num: "05", title: "Outboard Flaps", ata: "ATA 57", class: "High-Lift Device", qr: "qr-part-05.png" },
 ];
 
 export default function Slide04KeyParts() {
@@ -110,6 +110,14 @@ export default function Slide04KeyParts() {
               {/* Interchangeable tag */}
               <div style={{ padding: "0.4vh 1vw", border: "0.1vw solid rgba(125,211,252,0.4)", fontSize: "0.7vw", color: "rgba(224,242,254,0.6)", letterSpacing: "0.1vw", whiteSpace: "nowrap" }}>
                 INTERCHANGEABLE
+              </div>
+
+              {/* Per-part QR */}
+              <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "0.3vh", flexShrink: 0 }}>
+                <div style={{ padding: "0.3vw", backgroundColor: "#FFFFFF", border: "0.1vw solid #7DD3FC" }}>
+                  <img src={import.meta.env.BASE_URL + part.qr} alt={`${part.title} SV photos QR`} crossOrigin="anonymous" style={{ width: "8vh", height: "8vh", display: "block" }} />
+                </div>
+                <div style={{ fontSize: "0.55vw", color: "#7DD3FC", letterSpacing: "0.08vw" }}>SCAN — SV PHOTOS</div>
               </div>
             </div>
           ))}
