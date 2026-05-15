@@ -66,7 +66,7 @@ export default function Slide04KeyParts() {
         </div>
 
         {/* Parts grid */}
-        <div style={{ flex: 1, display: "flex", flexDirection: "column", gap: "1.8vh", justifyContent: "center" }}>
+        <div style={{ flex: 1, display: "flex", flexDirection: "column", gap: "1.2vh", justifyContent: "center" }}>
           {parts.map((part, i) => (
             <div
               key={i}
@@ -75,7 +75,7 @@ export default function Slide04KeyParts() {
                 alignItems: "center",
                 border: "0.1vw solid rgba(125,211,252,0.3)",
                 backgroundColor: i === 0 ? "rgba(125,211,252,0.07)" : "rgba(125,211,252,0.03)",
-                padding: "1.6vh 2vw",
+                padding: "0.8vh 2vw",
                 gap: "3vw",
                 position: "relative",
                 overflow: "hidden",
@@ -115,7 +115,7 @@ export default function Slide04KeyParts() {
               {/* Per-part QR */}
               <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "0.3vh", flexShrink: 0 }}>
                 <div style={{ padding: "0.3vw", backgroundColor: "#FFFFFF", border: "0.1vw solid #7DD3FC" }}>
-                  <img src={import.meta.env.BASE_URL + part.qr} alt={`${part.title} SV photos QR`} crossOrigin="anonymous" style={{ width: "8vh", height: "8vh", display: "block" }} />
+                  <img src={import.meta.env.BASE_URL + part.qr} alt={`${part.title} SV photos QR`} crossOrigin="anonymous" style={{ width: "6.5vh", height: "6.5vh", display: "block" }} />
                 </div>
                 <div style={{ fontSize: "0.55vw", color: "#7DD3FC", letterSpacing: "0.08vw" }}>SCAN — SV PHOTOS</div>
               </div>
