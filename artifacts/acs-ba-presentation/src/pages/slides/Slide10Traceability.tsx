@@ -16,7 +16,7 @@ const items = [
   {
     label: "RCTDS",
     title: "Removable Component Transfer Data Sheets",
-    detail: "Completed for all ACS sales. Easy to read and interpret — pages aligned, links highlighted.",
+    detail: "Completed for all operator sales. Easy to read and interpret — pages aligned, links highlighted.",
     qr: "qr-rctds.png",
     qrLabel: "RCTDS — IC10369",
   },
