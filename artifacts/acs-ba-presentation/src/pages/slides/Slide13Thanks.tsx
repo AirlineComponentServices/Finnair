@@ -83,20 +83,7 @@ export default function Slide13Thanks() {
 
       {/* Lower content block */}
       <div style={{ position: "absolute", left: 0, right: 0, top: "74vh", bottom: "12vh", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "flex-start", gap: "1.8vh", textAlign: "center", padding: "0 8vw" }}>
-        {/* Contact strip */}
-        <div style={{ display: "flex", gap: "3vw", alignItems: "center", border: "0.1vw solid rgba(125,211,252,0.5)", padding: "1.5vh 3vw", backgroundColor: "rgba(15,37,55,0.7)" }}>
-          <div style={{ textAlign: "left" }}>
-            <div style={{ fontSize: "0.7vw", color: "#7DD3FC", letterSpacing: "0.15vw" }}>NEXT STEP</div>
-            <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "1.25vw", color: "#FFFFFF", fontWeight: 600 }}>Discuss BA requirements & portal access</div>
-          </div>
-          <div style={{ width: "0.1vw", height: "5vh", backgroundColor: "rgba(125,211,252,0.4)" }} />
-          <div style={{ textAlign: "left" }}>
-            <div style={{ fontSize: "0.7vw", color: "#7DD3FC", letterSpacing: "0.15vw" }}>CONTACT</div>
-            <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "1.25vw", color: "#FFFFFF", fontWeight: 600 }}>Airline Component Services Ltd.</div>
-          </div>
-        </div>
-
-        <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "1.4vw", color: "#FFFFFF", letterSpacing: "0.25vw", marginTop: "1.2vh", fontWeight: 600 }}>
+        <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "1.4vw", color: "#FFFFFF", letterSpacing: "0.25vw", fontWeight: 600 }}>
           GLOBAL INVENTORY  ·  TECHNICAL EXPERTISE  ·  AOG SUPPORT  ·  COMMITTED TO QUALITY
         </div>
       </div>
