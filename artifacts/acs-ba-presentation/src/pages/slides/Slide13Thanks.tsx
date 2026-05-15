@@ -51,38 +51,38 @@ export default function Slide13Thanks() {
       </div>
 
       {/* Smaller THANK YOU heading — top */}
-      <div style={{ position: "absolute", top: "10vh", left: 0, right: 0, display: "flex", flexDirection: "column", alignItems: "center", gap: "1.5vh" }}>
+      <div style={{ position: "absolute", top: "16vh", left: 0, right: 0, display: "flex", flexDirection: "column", alignItems: "center", gap: "1.8vh" }}>
         <h1 style={{
           fontFamily: "'Space Grotesk', sans-serif",
-          fontSize: "5vw",
+          fontSize: "3.4vw",
           fontWeight: 700,
           margin: 0,
           textTransform: "uppercase",
-          letterSpacing: "-0.18vw",
+          letterSpacing: "-0.1vw",
           color: "#FFFFFF",
           lineHeight: 0.95,
-          textShadow: "0.15vw 0.15vw 0 rgba(125,211,252,0.3), 0 0 1vw rgba(15,37,55,0.6)",
+          textShadow: "0.1vw 0.1vw 0 rgba(125,211,252,0.3), 0 0 0.8vw rgba(15,37,55,0.6)",
         }}>
           Thank You
         </h1>
         <div style={{ display: "flex", alignItems: "center", gap: "1.2vw" }}>
-          <span style={{ borderTop: "0.15vh solid #7DD3FC", width: "6vw" }} />
-          <span style={{ fontSize: "0.95vw", color: "#FFFFFF", letterSpacing: "0.3vw", fontWeight: 500 }}>QUESTIONS WELCOME</span>
-          <span style={{ borderTop: "0.15vh solid #7DD3FC", width: "6vw" }} />
+          <span style={{ borderTop: "0.15vh solid #7DD3FC", width: "5vw" }} />
+          <span style={{ fontSize: "0.85vw", color: "#FFFFFF", letterSpacing: "0.3vw", fontWeight: 500 }}>QUESTIONS WELCOME</span>
+          <span style={{ borderTop: "0.15vh solid #7DD3FC", width: "5vw" }} />
         </div>
       </div>
 
       {/* Hero co-brand logo */}
-      <div style={{ position: "absolute", top: "32vh", left: 0, right: 0, display: "flex", justifyContent: "center" }}>
+      <div style={{ position: "absolute", top: "36vh", left: 0, right: 0, display: "flex", justifyContent: "center" }}>
         <img
           src={import.meta.env.BASE_URL + "acs-ba-logo-v2.png"}
           alt="ACS x British Airways"
-          style={{ height: "42vh", maxWidth: "92vw", objectFit: "contain", filter: "drop-shadow(0 0.5vh 1vh rgba(15,37,55,0.7))" }}
+          style={{ height: "32vh", maxWidth: "70vw", objectFit: "contain", filter: "drop-shadow(0 0.5vh 1vh rgba(15,37,55,0.7))" }}
         />
       </div>
 
       {/* Lower content block */}
-      <div style={{ position: "absolute", left: 0, right: 0, top: "76vh", bottom: "9vh", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "flex-start", gap: "1.5vh", textAlign: "center", padding: "0 8vw" }}>
+      <div style={{ position: "absolute", left: 0, right: 0, top: "74vh", bottom: "12vh", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "flex-start", gap: "1.8vh", textAlign: "center", padding: "0 8vw" }}>
         {/* Contact strip */}
         <div style={{ display: "flex", gap: "3vw", alignItems: "center", border: "0.1vw solid rgba(125,211,252,0.5)", padding: "1.5vh 3vw", backgroundColor: "rgba(15,37,55,0.7)" }}>
           <div style={{ textAlign: "left" }}>
