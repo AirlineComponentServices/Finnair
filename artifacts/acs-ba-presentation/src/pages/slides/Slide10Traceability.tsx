@@ -124,7 +124,7 @@ export default function Slide10Traceability() {
                 {item.qr && (
                   <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "0.5vh", flexShrink: 0 }}>
                     <div style={{ padding: "0.4vw", backgroundColor: "#FFFFFF", border: "0.1vw solid #7DD3FC" }}>
-                      <img src={import.meta.env.BASE_URL + item.qr} alt={item.qrLabel} crossOrigin="anonymous" style={{ width: "7vh", height: "7vh", display: "block" }} />
+                      <img src={import.meta.env.BASE_URL + item.qr} alt={item.qrLabel} crossOrigin="anonymous" style={{ width: "13vh", height: "13vh", display: "block" }} />
                     </div>
                     <div style={{ fontSize: "0.6vw", color: "#7DD3FC", letterSpacing: "0.08vw", textAlign: "center" }}>SCAN — {item.qrLabel}</div>
                   </div>
