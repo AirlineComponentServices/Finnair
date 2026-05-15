@@ -48,11 +48,11 @@ export default function Slide05TracePack() {
               Trace Pack Example
             </h2>
             <div style={{ fontSize: "0.85vw", color: "#7DD3FC", letterSpacing: "0.12vw", marginTop: "0.8vh" }}>
-              FIG. 04 — SAMPLE DOCUMENTATION PACKAGE — ELEVATOR IC10369
+              FIG. 04 — SAMPLE DOCUMENTATION PACKAGE — FLAP TRACE
             </div>
           </div>
           <div style={{ textAlign: "right", fontSize: "0.78vw", color: "rgba(224,242,254,0.6)", letterSpacing: "0.1vw" }}>
-            <div>REF: IC10369</div>
+            <div>REF: FLAP TRACE</div>
             <div style={{ color: "#7DD3FC" }}>SCAN TO OPEN</div>
           </div>
         </div>
@@ -89,7 +89,7 @@ export default function Slide05TracePack() {
                 A complete documentation package — one scan away.
               </div>
               <div style={{ fontSize: "1.05vw", color: "rgba(224,242,254,0.75)", lineHeight: 1.55 }}>
-                Every ACS sale ships with a full trace pack. This is the live example for Elevator <span style={{ color: "#7DD3FC" }}>IC10369</span> — exactly the format BA will receive.
+                Every ACS sale ships with a full trace pack. This is the live example for a <span style={{ color: "#7DD3FC" }}>Flap</span> — exactly the format BA will receive.
               </div>
             </div>
 
