@@ -16,10 +16,11 @@ const benefits = [
   { num: "01", text: "Swift approval" },
   { num: "02", text: "No unapproved repairs" },
   { num: "03", text: "Detailed repair information" },
-  { num: "04", text: "Airworthiness Directive compliance" },
+  { num: "04", text: "AD compliance visible" },
   { num: "05", text: "Quicker to install" },
   { num: "06", text: "Confirmation of OEM legitimate parts" },
   { num: "07", text: "Reduces time from order to wing" },
+  { num: "08", text: "Assist with BA technical approval" },
 ];
 
 export default function Slide11TraceabilityBA() {
@@ -57,7 +58,7 @@ export default function Slide11TraceabilityBA() {
           </div>
           <div style={{ textAlign: "right", fontSize: "0.78vw", color: "rgba(224,242,254,0.6)", letterSpacing: "0.1vw" }}>
             <div>BENEFIT: OPERATIONAL</div>
-            <div style={{ color: "#7DD3FC" }}>7 KEY ADVANTAGES</div>
+            <div style={{ color: "#7DD3FC" }}>8 KEY ADVANTAGES</div>
           </div>
         </div>
 
