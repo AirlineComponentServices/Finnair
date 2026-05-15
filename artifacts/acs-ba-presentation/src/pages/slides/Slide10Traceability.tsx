@@ -17,11 +17,15 @@ const items = [
     label: "RCTDS",
     title: "Removable Component Transfer Data Sheets",
     detail: "Completed for all ACS sales. Easy to read and interpret — pages aligned, links highlighted.",
+    qr: "qr-rctds.png",
+    qrLabel: "RCTDS — IC10369",
   },
   {
     label: "ACS STOCK",
     title: "Back to Birth Traceability",
     detail: "Airbus repair data requested. Previous Dent & Buckle charts included for all ACS stock units.",
+    qr: "qr-trace.png",
+    qrLabel: "TRACE — IC10369",
   },
   {
     label: "RETURN CORES",
@@ -107,14 +111,24 @@ export default function Slide10Traceability() {
                 </div>
               </div>
               {/* Card body */}
-              <div style={{ padding: "1.5vh 1.2vw 1.5vh 1.5vw", flex: 1, display: "flex", flexDirection: "column", justifyContent: "center", position: "relative", paddingLeft: "2.5vw" }}>
+              <div style={{ padding: "1.5vh 1.2vw 1.5vh 2.5vw", flex: 1, display: "flex", alignItems: "center", gap: "1.2vw", position: "relative" }}>
                 <div style={{ position: "absolute", left: "1.2vw", top: 0, bottom: 0, width: "0.25vw", backgroundColor: "#7DD3FC" }} />
-                <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "1.15vw", color: "#FFFFFF", fontWeight: 600, marginBottom: "0.8vh", lineHeight: 1.3 }}>
-                  {item.title}
+                <div style={{ flex: 1, display: "flex", flexDirection: "column", justifyContent: "center" }}>
+                  <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "1.15vw", color: "#FFFFFF", fontWeight: 600, marginBottom: "0.8vh", lineHeight: 1.3 }}>
+                    {item.title}
+                  </div>
+                  <div style={{ fontSize: "1vw", color: "rgba(224,242,254,0.8)", lineHeight: 1.6 }}>
+                    {item.detail}
+                  </div>
                 </div>
-                <div style={{ fontSize: "1vw", color: "rgba(224,242,254,0.8)", lineHeight: 1.6 }}>
-                  {item.detail}
-                </div>
+                {item.qr && (
+                  <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "0.5vh", flexShrink: 0 }}>
+                    <div style={{ padding: "0.4vw", backgroundColor: "#FFFFFF", border: "0.1vw solid #7DD3FC" }}>
+                      <img src={import.meta.env.BASE_URL + item.qr} alt={item.qrLabel} crossOrigin="anonymous" style={{ width: "7vh", height: "7vh", display: "block" }} />
+                    </div>
+                    <div style={{ fontSize: "0.6vw", color: "#7DD3FC", letterSpacing: "0.08vw", textAlign: "center" }}>SCAN — {item.qrLabel}</div>
+                  </div>
+                )}
               </div>
             </div>
           ))}
