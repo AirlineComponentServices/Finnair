@@ -84,8 +84,8 @@ export default function Slide05TracePack() {
               <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "2vw", color: "#FFFFFF", fontWeight: 700, lineHeight: 1.15, marginBottom: "1vh" }}>A complete documentation package 
               23-Apr-2026
 </div>
-              <div style={{ fontSize: "1.05vw", color: "rgba(224,242,254,0.75)", lineHeight: 1.55 }}>
-                Every ACS sale ships with a full trace pack. This is the live example for a <span style={{ color: "#7DD3FC" }}>Flap</span> — exactly the format BA will receive.
+              <div style={{ fontSize: "1.05vw", color: "rgba(224,242,254,0.75)", lineHeight: 1.55, fontFamily: "'DM Mono', monospace", letterSpacing: "0.05vw" }}>
+                INBOARD MAIN FLAP ASSEMBLY <span style={{ color: "#7DD3FC" }}>D5757065002600</span>
               </div>
             </div>
 
