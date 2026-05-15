@@ -33,7 +33,7 @@ const items = [
     detail: "Airbus repair data requested. Previous Dent & Buckle charts included for all return cores.",
   },
   {
-    label: "MPD TASKS",
+    label: "BRITISH AIRWAYS MPD TASKS",
     title: "Maintenance Planning Document Compliance",
     detail: "MPD tasks completed during repairs — including BA Elevator tip cap inspection and Flap internal inspection.",
   },
