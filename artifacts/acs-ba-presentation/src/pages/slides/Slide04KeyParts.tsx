@@ -54,7 +54,7 @@ export default function Slide04KeyParts() {
               Key Parts
             </h2>
             <div style={{ fontSize: "0.85vw", color: "#7DD3FC", letterSpacing: "0.12vw", marginTop: "0.8vh" }}>
-              FIG. 03 — AVAILABLE COMPONENTS FOR BRITISH AIRWAYS (1 OF 2)
+              FIG. 03 — COMPONENTS ACS SPECIALISES IN (1 OF 2)
             </div>
           </div>
           <div style={{ textAlign: "right", fontSize: "0.78vw", color: "rgba(224,242,254,0.6)", letterSpacing: "0.1vw" }}>
