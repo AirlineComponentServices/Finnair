@@ -23,7 +23,7 @@ const items = [
   {
     label: "ACS STOCK",
     title: "Back to Birth Traceability",
-    detail: "Airbus repair data requested. Previous Dent & Buckle charts included for all ACS stock units.",
+    detail: "Airbus repair data requested. Previous Dent & Buckle charts and previous repair history included for all ACS stock units.",
     qr: "qr-trace.png",
     qrLabel: "TRACE — IC10369",
   },
