@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  
+    <!-- Outer dashed blueprint frame -->
+    <rect x="80" y="80" width="864" height="864" fill="none" stroke="rgba(125,211,252,0.45)" stroke-width="4" stroke-dasharray="14 10"/>
+    <!-- Corner crosshair ticks -->
+    <g stroke="#7DD3FC" stroke-width="6" stroke-linecap="round">
+      <line x1="50" y1="80" x2="110" y2="80"/><line x1="80" y1="50" x2="80" y2="110"/>
+      <line x1="914" y1="80" x2="974" y2="80"/><line x1="944" y1="50" x2="944" y2="110"/>
+      <line x1="50" y1="944" x2="110" y2="944"/><line x1="80" y1="914" x2="80" y2="974"/>
+      <line x1="914" y1="944" x2="974" y2="944"/><line x1="944" y1="914" x2="944" y2="974"/>
+    </g>
+  
+  <!-- Gear teeth: 12 rectangles around a circle -->
+  <g fill="none" stroke="#7DD3FC" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(512,230) rotate(0)"><rect x="-26" y="-40" width="52" height="60" rx="6"/></g>
+  <g transform="translate(667,271.53212482682403) rotate(30)"><rect x="-26" y="-40" width="52" height="60" rx="6"/></g>
+  <g transform="translate(780.467875173176,385) rotate(60)"><rect x="-26" y="-40" width="52" height="60" rx="6"/></g>
+  <g transform="translate(822,540) rotate(90)"><rect x="-26" y="-40" width="52" height="60" rx="6"/></g>
+  <g transform="translate(780.467875173176,695) rotate(120)"><rect x="-26" y="-40" width="52" height="60" rx="6"/></g>
+  <g transform="translate(667,808.467875173176) rotate(150)"><rect x="-26" y="-40" width="52" height="60" rx="6"/></g>
+  <g transform="translate(512,850) rotate(180)"><rect x="-26" y="-40" width="52" height="60" rx="6"/></g>
+  <g transform="translate(357.00000000000006,808.467875173176) rotate(210)"><rect x="-26" y="-40" width="52" height="60" rx="6"/></g>
+  <g transform="translate(243.53212482682397,695) rotate(240)"><rect x="-26" y="-40" width="52" height="60" rx="6"/></g>
+  <g transform="translate(202,540) rotate(270)"><rect x="-26" y="-40" width="52" height="60" rx="6"/></g>
+  <g transform="translate(243.53212482682403,385) rotate(300)"><rect x="-26" y="-40" width="52" height="60" rx="6"/></g>
+  <g transform="translate(356.9999999999999,271.5321248268241) rotate(330)"><rect x="-26" y="-40" width="52" height="60" rx="6"/></g>
+    <!-- Gear outer + inner ring -->
+    <circle cx="512" cy="540" r="270"/>
+    <circle cx="512" cy="540" r="230"/>
+  </g>
+  <!-- Airplane inside gear (side view) -->
+  <path fill="#7DD3FC" stroke="none" d="
+      M 325,531.5
+      L 359,521.3 L 546,521.3
+      L 580,463.5 L 605.5,463.5 L 592.75,521.3
+      L 665,521.3 L 703.25,535.75 L 703.25,552.75
+      L 665,563.8 L 563,563.8
+      L 546,591 L 520.5,591 L 533.25,563.8
+      L 427,563.8 L 393,608 L 367.5,608 L 376,563.8
+      L 325,548.5 Z"/>
+  <!-- Construction crosshair -->
+  <g stroke="rgba(125,211,252,0.45)" stroke-width="3" stroke-dasharray="10 8" fill="none">
+    <line x1="150" y1="540" x2="874" y2="540"/>
+    <line x1="512" y1="190" x2="512" y2="890"/>
+  </g>
+  </svg>

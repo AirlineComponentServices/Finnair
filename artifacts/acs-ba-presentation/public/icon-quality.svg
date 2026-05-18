@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  
+    <!-- Outer dashed blueprint frame -->
+    <rect x="80" y="80" width="864" height="864" fill="none" stroke="rgba(125,211,252,0.45)" stroke-width="4" stroke-dasharray="14 10"/>
+    <!-- Corner crosshair ticks -->
+    <g stroke="#7DD3FC" stroke-width="6" stroke-linecap="round">
+      <line x1="50" y1="80" x2="110" y2="80"/><line x1="80" y1="50" x2="80" y2="110"/>
+      <line x1="914" y1="80" x2="974" y2="80"/><line x1="944" y1="50" x2="944" y2="110"/>
+      <line x1="50" y1="944" x2="110" y2="944"/><line x1="80" y1="914" x2="80" y2="974"/>
+      <line x1="914" y1="944" x2="974" y2="944"/><line x1="944" y1="914" x2="944" y2="974"/>
+    </g>
+  
+  <g fill="none" stroke="#7DD3FC" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Shield -->
+    <path d="
+      M 512 250
+      L 760 320
+      L 760 560
+      C 760 700 660 800 512 850
+      C 364 800 264 700 264 560
+      L 264 320 Z"/>
+    <!-- Inner shield border -->
+    <path d="
+      M 512 305
+      L 710 360
+      L 710 555
+      C 710 668 630 750 512 792
+      C 394 750 314 668 314 555
+      L 314 360 Z" stroke-dasharray="10 8" stroke-width="5" stroke="rgba(125,211,252,0.45)"/>
+    <!-- Checkmark -->
+    <polyline points="395,560 480,650 640,475" stroke-width="22"/>
+    <!-- Wing flourishes on sides -->
+    <path d="M 264 360 L 150 340 L 200 380 L 110 390 L 220 410 L 264 410" stroke-width="10"/>
+    <path d="M 760 360 L 874 340 L 824 380 L 914 390 L 804 410 L 760 410" stroke-width="10"/>
+  </g>
+  <!-- Construction crosshair -->
+  <g stroke="rgba(125,211,252,0.45)" stroke-width="3" stroke-dasharray="10 8" fill="none">
+    <line x1="150" y1="560" x2="874" y2="560"/>
+    <line x1="512" y1="200" x2="512" y2="890"/>
+  </g>
+  </svg>

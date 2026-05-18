@@ -18,3 +18,27 @@ id = "JOC47C5ecq3yi6ul8fKxU"
 uri = "file://.local/outputs/-Technical--ACS-Presentation.pdf"
 type = "pdf"
 title = "(Technical) ACS Presentation.pdf"
+
+[[outputs]]
+id = "zPrUGReBrV2NX87y3Dm4V"
+uri = "file://.local/outputs/icon-aog-support.png"
+type = "image"
+title = "Icon — AOG Support (transparent PNG)"
+
+[[outputs]]
+id = "D3ARcEsXeae_7InD5_C0o"
+uri = "file://.local/outputs/icon-global-inventory.png"
+type = "image"
+title = "Icon — Global Inventory (transparent PNG)"
+
+[[outputs]]
+id = "5xBz2Pdo4sqBD9QlW8gDn"
+uri = "file://.local/outputs/icon-technical-expertise.png"
+type = "image"
+title = "Icon — Technical Expertise (transparent PNG)"
+
+[[outputs]]
+id = "PUIS_6l3MFbIwkzFzDPir"
+uri = "file://.local/outputs/icon-quality.png"
+type = "image"
+title = "Icon — Quality (transparent PNG)"
