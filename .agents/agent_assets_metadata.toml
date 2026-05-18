@@ -6,3 +6,9 @@ id = "QBPSSpIW8kiXsX9nbW7Bw"
 uri = "file://.local/outputs/ACS-British-Airways-Presentation.pdf"
 type = "pdf"
 title = "ACS British Airways Presentation (PDF)"
+
+[[outputs]]
+id = "PfjYVa0dAigPEf7_e9_IM"
+uri = "file://.local/outputs/ACS-British-Airways-Presentation.pptx"
+type = "slides"
+title = "ACS British Airways Presentation (PPTX)"
