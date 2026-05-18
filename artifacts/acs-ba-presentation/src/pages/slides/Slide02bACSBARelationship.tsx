@@ -31,7 +31,7 @@ const cards = [
     label: "BRITISH AIRWAYS MPD TASKS",
     title: "Maintenance Planning Document Compliance",
     detail: "MPD tasks completed during repairs — example: BA Elevator tip caps and internal inspection — performed before delivery.",
-    metric: "MPD",
+    metric: "MPDC",
     metricLabel: "DONE AT REPAIR",
   },
 ];
