@@ -71,47 +71,54 @@ export default function Slide12InventoryPortal() {
           </div>
 
           {/* Right — access details + features */}
-          <div style={{ flex: 1, display: "flex", flexDirection: "column", gap: "2vh", minHeight: 0 }}>
+          <div style={{ flex: 1, display: "flex", flexDirection: "column", gap: "1.5vh", minHeight: 0 }}>
 
-            {/* BA Logins */}
-            <div style={{ border: "0.1vw solid rgba(125,211,252,0.35)", backgroundColor: "rgba(125,211,252,0.04)", overflow: "hidden" }}>
-              <div style={{ borderBottom: "0.1vw solid rgba(125,211,252,0.3)", padding: "0.5vh 1vw", fontSize: "0.68vw", color: "#7DD3FC", letterSpacing: "0.1vw" }}>
-                BA PORTAL ACCESS — 3 LOCATIONS
+            {/* BA Logins + QR */}
+            <div style={{ border: "0.1vw solid rgba(125,211,252,0.35)", backgroundColor: "rgba(125,211,252,0.04)", display: "flex", flexShrink: 0 }}>
+              {/* Logins column */}
+              <div style={{ flex: 1, borderRight: "0.1vw solid rgba(125,211,252,0.25)" }}>
+                <div style={{ borderBottom: "0.1vw solid rgba(125,211,252,0.3)", padding: "0.5vh 1vw", fontSize: "0.68vw", color: "#7DD3FC", letterSpacing: "0.1vw" }}>
+                  BA PORTAL LOGINS — 3 LOCATIONS
+                </div>
+                <div style={{ padding: "1.2vh 1vw", display: "flex", flexDirection: "column", gap: "1vh" }}>
+
+                  {[
+                    { user: "BAEG", loc: "British Airways (Gatwick)" },
+                    { user: "BALHR", loc: "British Airways (Heathrow)" },
+                    { user: "BAMG", loc: "British Airways (Glasgow)" },
+                  ].map((row, i, arr) => (
+                    <div key={row.user} style={{ display: "flex", alignItems: "center", gap: "0.9vw", borderBottom: i < arr.length - 1 ? "0.1vw dashed rgba(125,211,252,0.15)" : "none", paddingBottom: i < arr.length - 1 ? "1vh" : 0 }}>
+                      <div style={{ flex: 1 }}>
+                        <div style={{ fontSize: "0.7vw", color: "rgba(224,242,254,0.55)", letterSpacing: "0.05vw", marginBottom: "0.3vh" }}>{row.loc}</div>
+                        <div style={{ display: "flex", gap: "0.8vw", alignItems: "center" }}>
+                          <div style={{ display: "flex", flexDirection: "column" }}>
+                            <div style={{ fontSize: "0.55vw", color: "#7DD3FC", letterSpacing: "0.1vw" }}>USER</div>
+                            <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "1.05vw", fontWeight: 700, color: "#FFFFFF" }}>{row.user}</div>
+                          </div>
+                          <div style={{ width: "0.1vw", height: "3vh", backgroundColor: "rgba(125,211,252,0.3)" }} />
+                          <div style={{ display: "flex", flexDirection: "column" }}>
+                            <div style={{ fontSize: "0.55vw", color: "#7DD3FC", letterSpacing: "0.1vw" }}>PASSWORD</div>
+                            <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "1.05vw", fontWeight: 700, color: "#FFFFFF" }}>Airbus1</div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  ))}
+
+                </div>
               </div>
-              <div style={{ padding: "1.2vh 1.2vw", display: "flex", flexDirection: "column", gap: "1.2vh" }}>
-
-                <div style={{ display: "flex", alignItems: "center", gap: "1.2vw", borderBottom: "0.1vw dashed rgba(125,211,252,0.15)", paddingBottom: "1.2vh" }}>
-                  <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "1.1vw", fontWeight: 700, color: "#7DD3FC", minWidth: "4.5vw" }}>BAEG</div>
-                  <div style={{ width: "0.1vw", height: "3vh", backgroundColor: "rgba(125,211,252,0.3)" }} />
-                  <div>
-                    <div style={{ fontSize: "0.9vw", color: "#FFFFFF", fontWeight: 500 }}>Gatwick@Procurement</div>
-                    <div style={{ fontSize: "0.72vw", color: "rgba(224,242,254,0.5)", marginTop: "0.2vh", letterSpacing: "0.05vw" }}>British Airways (Gatwick)</div>
-                  </div>
+              {/* QR column */}
+              <div style={{ width: "13vw", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", padding: "1vh 0.8vw", gap: "0.5vh", backgroundColor: "rgba(125,211,252,0.06)" }}>
+                <div style={{ fontSize: "0.6vw", color: "#7DD3FC", letterSpacing: "0.12vw", textAlign: "center" }}>SCAN TO LOG IN</div>
+                <div style={{ padding: "0.4vw", backgroundColor: "#FFFFFF", border: "0.1vw solid #7DD3FC" }}>
+                  <img src={import.meta.env.BASE_URL + "qr-portal-login.png"} alt="Portal Login QR" crossOrigin="anonymous" style={{ width: "9vw", height: "9vw", display: "block" }} />
                 </div>
-
-                <div style={{ display: "flex", alignItems: "center", gap: "1.2vw", borderBottom: "0.1vw dashed rgba(125,211,252,0.15)", paddingBottom: "1.2vh" }}>
-                  <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "1.1vw", fontWeight: 700, color: "#7DD3FC", minWidth: "4.5vw" }}>BALHR</div>
-                  <div style={{ width: "0.1vw", height: "3vh", backgroundColor: "rgba(125,211,252,0.3)" }} />
-                  <div>
-                    <div style={{ fontSize: "0.9vw", color: "#FFFFFF", fontWeight: 500 }}>Heathrow@Procurement</div>
-                    <div style={{ fontSize: "0.72vw", color: "rgba(224,242,254,0.5)", marginTop: "0.2vh", letterSpacing: "0.05vw" }}>British Airways (Heathrow)</div>
-                  </div>
-                </div>
-
-                <div style={{ display: "flex", alignItems: "center", gap: "1.2vw" }}>
-                  <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "1.1vw", fontWeight: 700, color: "#7DD3FC", minWidth: "4.5vw" }}>BAMG</div>
-                  <div style={{ width: "0.1vw", height: "3vh", backgroundColor: "rgba(125,211,252,0.3)" }} />
-                  <div>
-                    <div style={{ fontSize: "0.9vw", color: "#FFFFFF", fontWeight: 500 }}>Glasgow@Procurement</div>
-                    <div style={{ fontSize: "0.72vw", color: "rgba(224,242,254,0.5)", marginTop: "0.2vh", letterSpacing: "0.05vw" }}>British Airways (Glasgow)</div>
-                  </div>
-                </div>
-
+                <div style={{ fontSize: "0.55vw", color: "rgba(224,242,254,0.6)", textAlign: "center", letterSpacing: "0.05vw", lineHeight: 1.3 }}>inventoryportal.<br/>airlinecomponentservices.com</div>
               </div>
             </div>
 
             {/* Key features */}
-            <div style={{ display: "flex", flexDirection: "column", gap: "1.4vh", flex: 1 }}>
+            <div style={{ display: "flex", flexDirection: "column", gap: "1vh", flex: 1, minHeight: 0 }}>
 
               <div style={{ display: "flex", gap: "1vw", alignItems: "flex-start", position: "relative", paddingLeft: "1.2vw" }}>
                 <div style={{ position: "absolute", left: 0, top: "0.3vh", width: "0.25vw", height: "calc(100% - 0.3vh)", backgroundColor: "#7DD3FC" }} />
@@ -148,7 +155,7 @@ export default function Slide12InventoryPortal() {
         <div style={{ display: "flex", justifyContent: "space-between", borderTop: "0.1vh solid rgba(125,211,252,0.3)", paddingTop: "1.5vh", marginTop: "1.5vh" }}>
           <div style={{ fontSize: "0.75vw", color: "rgba(224,242,254,0.5)", letterSpacing: "0.1vw" }}>DRAWN BY: AIRLINE COMPONENT SERVICES LTD.</div>
           <div style={{ fontSize: "0.75vw", color: "rgba(224,242,254,0.5)", letterSpacing: "0.1vw" }}>DATE: 2026</div>
-          <div style={{ fontSize: "0.75vw", color: "rgba(224,242,254,0.5)", letterSpacing: "0.1vw" }}>SHEET: 07/07</div>
+          <div style={{ fontSize: "0.75vw", color: "rgba(224,242,254,0.5)", letterSpacing: "0.1vw" }}>SHEET: 10/11</div>
         </div>
       </div>
     </div>
