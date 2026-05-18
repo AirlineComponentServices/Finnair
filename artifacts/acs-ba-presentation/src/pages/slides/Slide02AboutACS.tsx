@@ -76,7 +76,7 @@ export default function Slide02AboutACS() {
               <div style={{ position: "absolute", left: 0, top: 0, width: "0.25vw", height: "100%", backgroundColor: "rgba(125,211,252,0.4)" }} />
               <h3 style={{ fontSize: "1.3vw", color: "#FFFFFF", margin: "0 0 0.8vh 0", fontFamily: "'Space Grotesk', sans-serif", letterSpacing: "0.02vw" }}>Quality & Approvals</h3>
               <p style={{ fontSize: "1.05vw", color: "rgba(224,242,254,0.8)", lineHeight: 1.65, margin: 0 }}>
-                Our quality management system is approved to ISO 9001:2015 and ASA 100 standards, reflecting our commitment to the highest standards across every aspect of the business.
+                Our quality management system is approved to ISO 9001:2015 and ASA 100 standards. We work exclusively with approved repair stations, each vetted through a strict onboarding process to ensure every component meets the highest standards of safety and traceability.
               </p>
             </div>
           </div>

@@ -12,3 +12,9 @@ id = "PfjYVa0dAigPEf7_e9_IM"
 uri = "file://.local/outputs/ACS-British-Airways-Presentation.pptx"
 type = "slides"
 title = "ACS British Airways Presentation (PPTX)"
+
+[[outputs]]
+id = "JOC47C5ecq3yi6ul8fKxU"
+uri = "file://.local/outputs/-Technical--ACS-Presentation.pdf"
+type = "pdf"
+title = "(Technical) ACS Presentation.pdf"
