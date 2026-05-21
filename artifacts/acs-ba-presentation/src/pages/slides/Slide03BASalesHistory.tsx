@@ -95,7 +95,7 @@ export default function Slide03BASalesHistory() {
             </div>
             <div style={{ padding: "1.5vw", border: "0.1vw solid rgba(125,211,252,0.4)", backgroundColor: "rgba(125,211,252,0.03)" }}>
               <div style={{ fontSize: "0.78vw", color: "rgba(224,242,254,0.65)", marginBottom: "0.8vh", letterSpacing: "0.1vw" }}>RMAs RAISED</div>
-              <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "3.2vw", color: "#FFFFFF", lineHeight: 1, fontWeight: 700 }}>12</div>
+              <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "3.2vw", color: "#FFFFFF", lineHeight: 1, fontWeight: 700 }}>5</div>
               <div style={{ fontSize: "0.68vw", color: "rgba(224,242,254,0.45)", marginTop: "0.6vh", letterSpacing: "0.08vw" }}>ACROSS ALL BA TRANSACTIONS INCLUDING UNUSED UNITS</div>
             </div>
             <div style={{ padding: "1.5vw", border: "0.1vw solid rgba(125,211,252,0.4)", backgroundColor: "rgba(125,211,252,0.03)" }}>
