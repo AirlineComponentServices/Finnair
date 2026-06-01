@@ -1,3 +1,5 @@
+import finnairLogo from "@assets/Finnair-Logo_1780323637070.png";
+
 const BP_BG: React.CSSProperties = {
   width: "100vw",
   height: "100vh",
@@ -73,12 +75,20 @@ export default function Slide13Thanks() {
       </div>
 
       {/* Hero co-brand logo */}
-      <div style={{ position: "absolute", top: "36vh", left: 0, right: 0, display: "flex", justifyContent: "center" }}>
+      <div style={{ position: "absolute", top: "38vh", left: 0, right: 0, display: "flex", justifyContent: "center", alignItems: "center", gap: "3vw" }}>
         <img
-          src={import.meta.env.BASE_URL + "acs-ba-logo-v2.png"}
-          alt="ACS x British Airways"
-          style={{ height: "32vh", maxWidth: "70vw", objectFit: "contain", filter: "drop-shadow(0 0.5vh 1vh rgba(15,37,55,0.7))" }}
+          src={import.meta.env.BASE_URL + "acs-logo.png"}
+          alt="ACS"
+          style={{ height: "20vh", maxWidth: "32vw", objectFit: "contain", filter: "drop-shadow(0 0.5vh 1vh rgba(15,37,55,0.7))" }}
         />
+        <span style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "4vw", fontWeight: 300, color: "#7DD3FC", lineHeight: 1, textShadow: "0 0 0.8vw rgba(15,37,55,0.6)" }}>×</span>
+        <div style={{ backgroundColor: "#FFFFFF", padding: "3.5vh 3vw", borderRadius: "1vh", display: "flex", alignItems: "center", boxShadow: "0 0.5vh 1vh rgba(15,37,55,0.7)" }}>
+          <img
+            src={finnairLogo}
+            alt="Finnair"
+            style={{ height: "8vh", maxWidth: "26vw", objectFit: "contain", display: "block" }}
+          />
+        </div>
       </div>
 
       {/* Lower content block */}

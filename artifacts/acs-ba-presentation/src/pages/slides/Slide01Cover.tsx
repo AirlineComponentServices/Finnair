@@ -94,8 +94,8 @@ export default function Slide01Cover() {
             </div>
           </div>
           <div style={{ textAlign: "right", fontSize: "0.8vw", color: "rgba(224,242,254,0.6)", letterSpacing: "0.1vw" }}>
-            <div style={{ marginBottom: "0.5vh" }}>CLIENT: BRITISH AIRWAYS</div>
-            <div>REF: BA-2026-001</div>
+            <div style={{ marginBottom: "0.5vh" }}>CLIENT: FINNAIR</div>
+            <div>REF: FIN-2026-001</div>
           </div>
         </div>
 
@@ -118,9 +118,7 @@ export default function Slide01Cover() {
               textShadow: "0.2vw 0.2vw 0 rgba(125,211,252,0.15)",
             }}
           >
-            British
-            <br />
-            Airways
+            Finnair
           </h1>
 
           <div style={{ display: "flex", alignItems: "flex-start", gap: "2vw" }}>

@@ -46,7 +46,7 @@ export default function Slide12InventoryPortal() {
               ACS Inventory Portal
             </h2>
             <div style={{ fontSize: "0.85vw", color: "#7DD3FC", letterSpacing: "0.12vw", marginTop: "0.6vh" }}>
-              FIG. 06 — GLOBAL INVENTORY — LIVE STOCK ACCESS FOR BRITISH AIRWAYS
+              FIG. 06 — GLOBAL INVENTORY — LIVE STOCK ACCESS FOR FINNAIR
             </div>
           </div>
           <div style={{ textAlign: "right", fontSize: "0.78vw", color: "rgba(224,242,254,0.6)", letterSpacing: "0.1vw" }}>
@@ -140,10 +140,10 @@ export default function Slide12InventoryPortal() {
                 <div style={{ position: "absolute", left: 0, top: "0.3vh", width: "0.25vw", height: "calc(100% - 0.3vh)", backgroundColor: "rgba(125,211,252,0.45)" }} />
                 <div>
                   <div style={{ display: "flex", alignItems: "center", gap: "0.8vw", marginBottom: "0.3vh" }}>
-                    <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "1vw", color: "#FFFFFF", fontWeight: 600 }}>Tailored BA View</div>
+                    <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "1vw", color: "#FFFFFF", fontWeight: 600 }}>Tailored Finnair View</div>
                     <div style={{ padding: "0.2vh 0.6vw", border: "0.1vw solid rgba(125,211,252,0.5)", fontSize: "0.6vw", color: "#7DD3FC", letterSpacing: "0.08vw" }}>IN PROGRESS</div>
                   </div>
-                  <div style={{ fontSize: "0.82vw", color: "rgba(224,242,254,0.75)", lineHeight: 1.55 }}>BA account being configured to display only relevant stock for your specific fleet.</div>
+                  <div style={{ fontSize: "0.82vw", color: "rgba(224,242,254,0.75)", lineHeight: 1.55 }}>Finnair account being configured to display only relevant stock for your specific fleet.</div>
                 </div>
               </div>
 

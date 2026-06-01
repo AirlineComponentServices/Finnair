@@ -41,15 +41,15 @@ export default function Slide03BASalesHistory() {
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", marginBottom: "3vh", borderBottom: "0.1vh solid rgba(125,211,252,0.3)", paddingBottom: "2vh" }}>
           <div>
             <h2 style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "4vw", fontWeight: 700, margin: 0, textTransform: "uppercase", letterSpacing: "-0.1vw", color: "#FFFFFF", textShadow: "0.1vw 0.1vw 0 rgba(125,211,252,0.2)" }}>
-              BA Sales History
+              Finnair Sales History
             </h2>
             <div style={{ fontSize: "0.85vw", color: "#7DD3FC", letterSpacing: "0.12vw", marginTop: "0.8vh" }}>
-              FIG. 02 — PREVIOUS SALES TO BRITISH AIRWAYS
+              FIG. 02 — PREVIOUS SALES TO FINNAIR
             </div>
           </div>
           <div style={{ textAlign: "right", fontSize: "0.78vw", color: "rgba(224,242,254,0.6)", letterSpacing: "0.1vw" }}>
-            <div>DATA SET: BA-SALES</div>
-            <div>PERIOD: HISTORICAL</div>
+            <div>DATA SET: FIN-SALES</div>
+            <div>PERIOD: SINCE JUN 2025</div>
           </div>
         </div>
 
@@ -58,7 +58,7 @@ export default function Slide03BASalesHistory() {
 
           {/* Left — most popular parts table */}
           <div style={{ flex: 1.4, border: "0.1vw solid rgba(125,211,252,0.3)", backgroundColor: "rgba(15,37,55,0.5)", display: "flex", flexDirection: "column", overflow: "hidden" }}>
-            <div style={{ borderBottom: "0.1vw solid rgba(125,211,252,0.3)", padding: "0.7vh 1vw", fontSize: "0.72vw", color: "#7DD3FC", letterSpacing: "0.1vw" }}>TABLE 1.0 — MOST ORDERED PARTS (SINCE 2013)</div>
+            <div style={{ borderBottom: "0.1vw solid rgba(125,211,252,0.3)", padding: "0.7vh 1vw", fontSize: "0.72vw", color: "#7DD3FC", letterSpacing: "0.1vw" }}>TABLE 1.0 — MOST ORDERED PARTS (SINCE JUNE 2025)</div>
             {/* Table header */}
             <div style={{ display: "flex", padding: "0.6vh 1.2vw", borderBottom: "0.1vw solid rgba(125,211,252,0.25)", backgroundColor: "rgba(125,211,252,0.08)" }}>
               <div style={{ flex: 2, fontSize: "0.68vw", color: "#7DD3FC", letterSpacing: "0.1vw" }}>PART NUMBER</div>
@@ -67,16 +67,14 @@ export default function Slide03BASalesHistory() {
             </div>
             {/* Table rows */}
             {[
-              { pn: "D5757100800100", desc: "R/H O/B Main Flap", qty: 28, highlight: true },
-              { pn: "D5757100800000", desc: "L/H O/B Main Flap", qty: 25, highlight: true },
-              { pn: "D4988500000400", desc: "APU Exhaust Muffler", qty: 10, highlight: false },
-              { pn: "D5757420201300", desc: "R/H O/B Main Flap", qty: 7, highlight: false },
-              { pn: "D5757420201200", desc: "L/H O/B Main Flap", qty: 7, highlight: false },
-              { pn: "D5528000301300", desc: "A320 R/H Elevator", qty: 7, highlight: false },
-              { pn: "D5746057700100", desc: "#5 R/H Slat", qty: 7, highlight: false },
-              { pn: "D5757065001600", desc: "L/H I/B Main Flap", qty: 6, highlight: false },
-              { pn: "D5757065001700", desc: "R/H I/B Main Flap", qty: 6, highlight: false },
-              { pn: "D54630052800200", desc: "Pylon Cover 413EL", qty: 6, highlight: false },
+              { pn: "D5757065002600", desc: "L/H I/B Main Flap", qty: 2, highlight: true },
+              { pn: "D5757065003100", desc: "R/H I/B Main Flap", qty: 1, highlight: false },
+              { pn: "D5757065002800", desc: "L/H I/B Main Flap", qty: 1, highlight: false },
+              { pn: "D5746037700200", desc: "#3 L/H Slat", qty: 1, highlight: false },
+              { pn: "D5757100800100", desc: "R/H O/B Main Flap", qty: 1, highlight: false },
+              { pn: "D5757420201900", desc: "R/H O/B Main Flap", qty: 1, highlight: false },
+              { pn: "D5746093000500", desc: "A320 #3 R/H Slat", qty: 1, highlight: false },
+              { pn: "642-1000-505", desc: "Inlet Cowl Assy", qty: 1, highlight: false },
             ].map((row, i) => (
               <div key={i} style={{ display: "flex", padding: "0.55vh 1.2vw", borderBottom: "0.1vw dashed rgba(125,211,252,0.12)", backgroundColor: row.highlight ? "rgba(125,211,252,0.07)" : "transparent", alignItems: "center" }}>
                 <div style={{ flex: 2, fontSize: "0.72vw", color: row.highlight ? "#7DD3FC" : "rgba(224,242,254,0.55)", fontFamily: "'DM Mono', monospace", letterSpacing: "0.03vw" }}>{row.pn}</div>
@@ -90,18 +88,18 @@ export default function Slide03BASalesHistory() {
           <div style={{ flex: 0.9, display: "flex", flexDirection: "column", gap: "2vh" }}>
             <div style={{ padding: "1.5vw", border: "0.15vw solid #7DD3FC", backgroundColor: "rgba(125,211,252,0.07)" }}>
               <div style={{ fontSize: "0.78vw", color: "rgba(224,242,254,0.65)", marginBottom: "0.8vh", letterSpacing: "0.1vw" }}>TOTAL PARTS SUPPLIED</div>
-              <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "3.2vw", color: "#FFFFFF", lineHeight: 1, fontWeight: 700 }}>601+</div>
-              <div style={{ fontSize: "0.68vw", color: "rgba(224,242,254,0.45)", marginTop: "0.6vh", letterSpacing: "0.08vw" }}>SINCE 2013</div>
+              <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "3.2vw", color: "#FFFFFF", lineHeight: 1, fontWeight: 700 }}>9</div>
+              <div style={{ fontSize: "0.68vw", color: "rgba(224,242,254,0.45)", marginTop: "0.6vh", letterSpacing: "0.08vw" }}>SINCE JUNE 2025</div>
             </div>
             <div style={{ padding: "1.5vw", border: "0.1vw solid rgba(125,211,252,0.4)", backgroundColor: "rgba(125,211,252,0.03)" }}>
               <div style={{ fontSize: "0.78vw", color: "rgba(224,242,254,0.65)", marginBottom: "0.8vh", letterSpacing: "0.1vw" }}>RMAs RAISED</div>
-              <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "3.2vw", color: "#FFFFFF", lineHeight: 1, fontWeight: 700 }}>5</div>
-              <div style={{ fontSize: "0.68vw", color: "rgba(224,242,254,0.45)", marginTop: "0.6vh", letterSpacing: "0.08vw" }}>ACROSS ALL BA TRANSACTIONS INCLUDING UNUSED UNITS</div>
+              <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "3.2vw", color: "#FFFFFF", lineHeight: 1, fontWeight: 700 }}>3</div>
+              <div style={{ fontSize: "0.68vw", color: "rgba(224,242,254,0.45)", marginTop: "0.6vh", letterSpacing: "0.08vw" }}>1 COMPLETE, 2 CANCELLED — ALL NOV 2025</div>
             </div>
             <div style={{ padding: "1.5vw", border: "0.1vw solid rgba(125,211,252,0.4)", backgroundColor: "rgba(125,211,252,0.03)" }}>
-              <div style={{ fontSize: "0.78vw", color: "rgba(224,242,254,0.65)", marginBottom: "0.8vh", letterSpacing: "0.1vw" }}>YEARS AS BA SUPPLIER</div>
-              <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "3.2vw", color: "#FFFFFF", lineHeight: 1, fontWeight: 700 }}>Since 2005</div>
-              <div style={{ fontSize: "0.68vw", color: "rgba(224,242,254,0.45)", marginTop: "0.6vh", letterSpacing: "0.08vw" }}>CONTINUOUS PARTNERSHIP SINCE 2013</div>
+              <div style={{ fontSize: "0.78vw", color: "rgba(224,242,254,0.65)", marginBottom: "0.8vh", letterSpacing: "0.1vw" }}>FINNAIR SUPPLIER SINCE</div>
+              <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "3.2vw", color: "#FFFFFF", lineHeight: 1, fontWeight: 700 }}>Jun 2025</div>
+              <div style={{ fontSize: "0.68vw", color: "rgba(224,242,254,0.45)", marginTop: "0.6vh", letterSpacing: "0.08vw" }}>NEW PARTNERSHIP — FIRST PARTS JUNE 2025</div>
             </div>
           </div>
         </div>

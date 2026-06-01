@@ -14,23 +14,16 @@ const BP_BG: React.CSSProperties = {
 
 const cards = [
   {
-    label: "BADC — 1 HOUR DISPATCH",
+    label: "1 HOUR DISPATCH",
     title: "AOG-Ready Despatch, Free of Charge",
-    detail: "All orders shipped from ACS UK HQ are despatched within one hour for BADC — at no charge to British Airways.",
+    detail: "All orders shipped from ACS UK HQ are despatched within one hour — at no charge to the customer.",
     metric: "≤ 1 HR",
     metricLabel: "ORDER → DESPATCH",
   },
   {
-    label: "EXTENDED RETURN CORE AGREEMENT",
-    title: "Longer Than Any Other Airline",
-    detail: "BA holds an extended return core agreement with ACS — longer than any other operator we work with. More time to remove, ship and reconcile cores.",
-    metric: "BA",
-    metricLabel: "LONGEST WINDOW",
-  },
-  {
-    label: "BRITISH AIRWAYS MPD TASKS",
+    label: "MPD TASKS",
     title: "Maintenance Planning Document Compliance",
-    detail: "MPD tasks completed during repairs — example: BA Elevator tip caps and internal inspection — performed before delivery.",
+    detail: "MPD tasks completed during repairs — for example, elevator tip caps and internal inspection — performed before delivery.",
     metric: "MPDC",
     metricLabel: "DONE AT REPAIR",
   },
@@ -53,7 +46,7 @@ export default function Slide02bACSBARelationship() {
       <div style={{ position: "absolute", top: "4vh", left: "50vw", transform: "translateX(-50%)", fontSize: "0.8vw", color: "#7DD3FC", display: "flex", alignItems: "center", gap: "1vw", letterSpacing: "0.15vw" }}>
         <span>|</span>
         <span style={{ borderTop: "0.1vh solid #7DD3FC", width: "10vw" }} />
-        <span>SECTION C — ACS × BRITISH AIRWAYS</span>
+        <span>SECTION C — ACS × FINNAIR</span>
         <span style={{ borderTop: "0.1vh solid #7DD3FC", width: "10vw" }} />
         <span>|</span>
       </div>
@@ -68,7 +61,7 @@ export default function Slide02bACSBARelationship() {
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", marginBottom: "2.5vh", borderBottom: "0.1vh solid rgba(125,211,252,0.3)", paddingBottom: "1.8vh" }}>
           <div>
             <h2 style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "4vw", fontWeight: 700, margin: 0, textTransform: "uppercase", letterSpacing: "-0.1vw", color: "#FFFFFF", textShadow: "0.1vw 0.1vw 0 rgba(125,211,252,0.2)" }}>
-              The ACS × BA Relationship
+              The ACS × Finnair Relationship
             </h2>
             <div style={{ fontSize: "0.85vw", color: "#7DD3FC", letterSpacing: "0.12vw", marginTop: "0.8vh" }}>
               FIG. 02 — WHY THIS PARTNERSHIP IS UNIQUE
@@ -76,7 +69,7 @@ export default function Slide02bACSBARelationship() {
           </div>
           <div style={{ textAlign: "right", fontSize: "0.78vw", color: "rgba(224,242,254,0.6)", letterSpacing: "0.1vw" }}>
             <div>STATUS: ACTIVE PARTNER</div>
-            <div style={{ color: "#7DD3FC" }}>BUILT AROUND BA</div>
+            <div style={{ color: "#7DD3FC" }}>BUILT AROUND FINNAIR</div>
           </div>
         </div>
 
@@ -90,16 +83,16 @@ export default function Slide02bACSBARelationship() {
           {/* Body */}
           <div style={{ flex: 1, padding: "2vh 2vw", display: "flex", flexDirection: "column", justifyContent: "center", gap: "0.6vh" }}>
             <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "1.6vw", color: "#FFFFFF", fontWeight: 700, lineHeight: 1.25 }}>
-              Founded by a former British Airways structural engineer.
+              Founded by a former airline structural engineer.
             </div>
             <div style={{ fontSize: "1vw", color: "rgba(224,242,254,0.85)", lineHeight: 1.55 }}>
-              ACS was built from the ground up on a deep, first-hand understanding of British Airways' needs and requirements — fleet, processes, paperwork and people.
+              ACS was built from the ground up on a deep, first-hand understanding of airline needs and requirements — fleet, processes, paperwork and people.
             </div>
           </div>
         </div>
 
-        {/* Three benefit cards */}
-        <div style={{ flex: 1, display: "grid", gridTemplateColumns: "1fr 1fr 1fr", gap: "2vw" }}>
+        {/* Benefit cards */}
+        <div style={{ flex: 1, display: "grid", gridTemplateColumns: "1fr 1fr", gap: "2vw" }}>
           {cards.map((c, i) => (
             <div
               key={i}

@@ -3,8 +3,8 @@
 "id": "a1b2c3d4-0001-4e5f-8a9b-c0d1e2f30001",
 "position": 1,
 "filepath": "src/pages/slides/Slide01Cover.tsx",
-"title": "British Airways — ACS Key Parts",
-"description": "Title slide: ACS presentation to British Airways, May 2026",
+"title": "Finnair — ACS Key Parts",
+"description": "Title slide: ACS presentation to Finnair, May 2026",
 "speakerNotes": ""
 },
 {
@@ -19,16 +19,16 @@
 "id": "a1b2c3d4-002b-4e5f-8a9b-c0d1e2f3002b",
 "position": 3,
 "filepath": "src/pages/slides/Slide02bACSBARelationship.tsx",
-"title": "The ACS × BA Relationship",
-"description": "Why our relationship is unique: founded by former BA structural engineer, 1-hour BADC dispatch, extended return core agreement, BA MPD tasks",
+"title": "The ACS × Finnair Relationship",
+"description": "Why our relationship is unique: founded by a former airline structural engineer, 1-hour free dispatch, MPD tasks done at repair",
 "speakerNotes": ""
 },
 {
 "id": "a1b2c3d4-0003-4e5f-8a9b-c0d1e2f30003",
 "position": 4,
 "filepath": "src/pages/slides/Slide03BASalesHistory.tsx",
-"title": "BA Sales History",
-"description": "Previous sales to British Airways: annual units, contract value, and delivery performance",
+"title": "Finnair Sales History",
+"description": "Previous sales to Finnair: most ordered parts, total parts supplied, and RMAs since June 2025",
 "speakerNotes": ""
 },
 {
@@ -67,8 +67,8 @@
 "id": "a1b2c3d4-0011-4e5f-8a9b-c0d1e2f30011",
 "position": 9,
 "filepath": "src/pages/slides/Slide11TraceabilityBA.tsx",
-"title": "Traceability — Why This Helps BA",
-"description": "Operational benefits of ACS traceability for British Airways",
+"title": "Traceability — Why This Helps Airline Customers",
+"description": "Operational benefits of ACS traceability for airline customers",
 "speakerNotes": ""
 },
 {
@@ -76,7 +76,7 @@
 "position": 10,
 "filepath": "src/pages/slides/Slide12InventoryPortal.tsx",
 "title": "ACS Inventory Portal",
-"description": "BA portal access across Gatwick, Heathrow and Glasgow — live stock, smart search, tailored account",
+"description": "Portal access across 3 locations — live stock, smart search, tailored Finnair account",
 "speakerNotes": ""
 },
 {
@@ -84,7 +84,7 @@
 "position": 11,
 "filepath": "src/pages/slides/Slide13Thanks.tsx",
 "title": "Thank You",
-"description": "Closing slide: thanks, ACS × British Airways branding, contact strip",
+"description": "Closing slide: thanks, ACS × Finnair branding, contact strip",
 "speakerNotes": ""
 }
 ]

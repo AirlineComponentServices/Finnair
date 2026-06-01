@@ -20,7 +20,7 @@ const benefits = [
   { num: "05", text: "Quicker to install" },
   { num: "06", text: "Confirmation of OEM legitimate parts" },
   { num: "07", text: "Reduces time from order to wing" },
-  { num: "08", text: "Assist with BA technical approval" },
+  { num: "08", text: "Assist with airline technical approval" },
 ];
 
 export default function Slide11TraceabilityBA() {
