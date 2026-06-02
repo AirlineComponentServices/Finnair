@@ -92,9 +92,9 @@ export default function Slide03BASalesHistory() {
               <div style={{ fontSize: "0.68vw", color: "rgba(224,242,254,0.45)", marginTop: "0.6vh", letterSpacing: "0.08vw" }}>SINCE JUNE 2025</div>
             </div>
             <div style={{ padding: "1.5vw", border: "0.1vw solid rgba(125,211,252,0.4)", backgroundColor: "rgba(125,211,252,0.03)" }}>
-              <div style={{ fontSize: "0.78vw", color: "rgba(224,242,254,0.65)", marginBottom: "0.8vh", letterSpacing: "0.1vw" }}>RMAs RAISED</div>
+              <div style={{ fontSize: "0.78vw", color: "rgba(224,242,254,0.65)", marginBottom: "0.8vh", letterSpacing: "0.1vw" }}>FLEET TYPES SUPPORTED</div>
               <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "3.2vw", color: "#FFFFFF", lineHeight: 1, fontWeight: 700 }}>3</div>
-              <div style={{ fontSize: "0.68vw", color: "rgba(224,242,254,0.45)", marginTop: "0.6vh", letterSpacing: "0.08vw" }}>1 COMPLETE, 2 CANCELLED — ALL NOV 2025</div>
+              <div style={{ fontSize: "0.68vw", color: "rgba(224,242,254,0.45)", marginTop: "0.6vh", letterSpacing: "0.08vw" }}>A320 · A321 · A330</div>
             </div>
             <div style={{ padding: "1.5vw", border: "0.1vw solid rgba(125,211,252,0.4)", backgroundColor: "rgba(125,211,252,0.03)" }}>
               <div style={{ fontSize: "0.78vw", color: "rgba(224,242,254,0.65)", marginBottom: "0.8vh", letterSpacing: "0.1vw" }}>FINNAIR SUPPLIER SINCE</div>
