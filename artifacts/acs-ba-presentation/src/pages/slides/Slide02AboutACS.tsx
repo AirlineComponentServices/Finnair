@@ -57,26 +57,33 @@ export default function Slide02AboutACS() {
         <div style={{ display: "flex", gap: "4vw", flex: 1 }}>
 
           {/* Left — text pillars */}
-          <div style={{ flex: 1.1, display: "flex", flexDirection: "column", gap: "3vh" }}>
+          <div style={{ flex: 1.1, display: "flex", flexDirection: "column", gap: "2.6vh" }}>
             <div style={{ position: "relative", paddingLeft: "2vw" }}>
               <div style={{ position: "absolute", left: 0, top: 0, width: "0.25vw", height: "100%", backgroundColor: "#7DD3FC" }} />
-              <h3 style={{ fontSize: "1.3vw", color: "#FFFFFF", margin: "0 0 0.8vh 0", fontFamily: "'Space Grotesk', sans-serif", letterSpacing: "0.02vw" }}>Who We Are</h3>
-              <p style={{ fontSize: "1.05vw", color: "rgba(224,242,254,0.8)", lineHeight: 1.65, margin: 0 }}>
-                Specialist stockists of rotable flight controls and structural components for Airbus and Boeing aircraft. ACS provides expert technical knowledge and an extensive inventory available on exchange, loan, or outright sale.
+              <h3 style={{ fontSize: "1.3vw", color: "#FFFFFF", margin: "0 0 0.6vh 0", fontFamily: "'Space Grotesk', sans-serif", letterSpacing: "0.02vw" }}>Who We Are</h3>
+              <p style={{ fontSize: "1.05vw", color: "rgba(224,242,254,0.8)", lineHeight: 1.6, margin: 0 }}>
+                Specialist stockists of rotable flight controls and structural components for Airbus and Boeing — technical expertise plus inventory on exchange, loan, or sale.
               </p>
             </div>
             <div style={{ position: "relative", paddingLeft: "2vw" }}>
               <div style={{ position: "absolute", left: 0, top: 0, width: "0.25vw", height: "100%", backgroundColor: "rgba(125,211,252,0.4)" }} />
-              <h3 style={{ fontSize: "1.3vw", color: "#FFFFFF", margin: "0 0 0.8vh 0", fontFamily: "'Space Grotesk', sans-serif", letterSpacing: "0.02vw" }}>Global Reach</h3>
-              <p style={{ fontSize: "1.05vw", color: "rgba(224,242,254,0.8)", lineHeight: 1.65, margin: 0 }}>
-                Serviceable inventory held in strategic locations across the UK, Europe, Middle East, USA, and Asia — enabling prompt delivery and support to customers worldwide. Decades of industry experience underpin a reputation built on trust, reliability, and proven expertise.
+              <h3 style={{ fontSize: "1.3vw", color: "#FFFFFF", margin: "0 0 0.6vh 0", fontFamily: "'Space Grotesk', sans-serif", letterSpacing: "0.02vw" }}>Founding</h3>
+              <p style={{ fontSize: "1.05vw", color: "rgba(224,242,254,0.8)", lineHeight: 1.6, margin: 0 }}>
+                Founded by a former airline structural engineer — built on first-hand understanding of airline fleet, processes and paperwork.
               </p>
             </div>
             <div style={{ position: "relative", paddingLeft: "2vw" }}>
               <div style={{ position: "absolute", left: 0, top: 0, width: "0.25vw", height: "100%", backgroundColor: "rgba(125,211,252,0.4)" }} />
-              <h3 style={{ fontSize: "1.3vw", color: "#FFFFFF", margin: "0 0 0.8vh 0", fontFamily: "'Space Grotesk', sans-serif", letterSpacing: "0.02vw" }}>Quality & Approvals</h3>
-              <p style={{ fontSize: "1.05vw", color: "rgba(224,242,254,0.8)", lineHeight: 1.65, margin: 0 }}>
-                Our quality management system is approved to ISO 9001:2015 and ASA 100 standards. We work exclusively with approved repair stations, each vetted through a strict onboarding process to ensure every component meets the highest standards of safety and traceability.
+              <h3 style={{ fontSize: "1.3vw", color: "#FFFFFF", margin: "0 0 0.6vh 0", fontFamily: "'Space Grotesk', sans-serif", letterSpacing: "0.02vw" }}>Global Reach</h3>
+              <p style={{ fontSize: "1.15vw", color: "#FFFFFF", lineHeight: 1.6, margin: 0, letterSpacing: "0.06vw", fontFamily: "'Space Grotesk', sans-serif", fontWeight: 600 }}>
+                UK · Europe · Middle East · USA · Asia
+              </p>
+            </div>
+            <div style={{ position: "relative", paddingLeft: "2vw" }}>
+              <div style={{ position: "absolute", left: 0, top: 0, width: "0.25vw", height: "100%", backgroundColor: "rgba(125,211,252,0.4)" }} />
+              <h3 style={{ fontSize: "1.3vw", color: "#FFFFFF", margin: "0 0 0.6vh 0", fontFamily: "'Space Grotesk', sans-serif", letterSpacing: "0.02vw" }}>Quality & Approvals</h3>
+              <p style={{ fontSize: "1.05vw", color: "rgba(224,242,254,0.8)", lineHeight: 1.6, margin: 0 }}>
+                ISO 9001:2015 and ASA 100 approved. We work only with vetted, approved repair stations.
               </p>
             </div>
           </div>
@@ -97,6 +104,10 @@ export default function Slide02AboutACS() {
                 <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", borderBottom: "0.1vw dashed rgba(125,211,252,0.2)", paddingBottom: "1.5vh" }}>
                   <span style={{ fontSize: "0.85vw", color: "rgba(224,242,254,0.65)", letterSpacing: "0.08vw" }}>ACTIVE AIRLINE CLIENTS</span>
                   <span style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "2.2vw", color: "#FFFFFF", fontWeight: 700 }}>160</span>
+                </div>
+                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", borderBottom: "0.1vw dashed rgba(125,211,252,0.2)", paddingBottom: "1.5vh" }}>
+                  <span style={{ fontSize: "0.85vw", color: "rgba(224,242,254,0.65)", letterSpacing: "0.08vw" }}>AOG DESPATCH<br /><span style={{ fontSize: "0.7vw", color: "rgba(224,242,254,0.45)" }}>FREE OF CHARGE</span></span>
+                  <span style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "2.2vw", color: "#FFFFFF", fontWeight: 700 }}>≤ 1 HR</span>
                 </div>
                 <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline" }}>
                   <span style={{ fontSize: "0.85vw", color: "rgba(224,242,254,0.65)", letterSpacing: "0.08vw" }}>APPROVALS HELD</span>

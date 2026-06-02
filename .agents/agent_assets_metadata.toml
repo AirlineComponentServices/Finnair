@@ -42,3 +42,9 @@ id = "PUIS_6l3MFbIwkzFzDPir"
 uri = "file://.local/outputs/icon-quality.png"
 type = "image"
 title = "Icon — Quality (transparent PNG)"
+
+[[outputs]]
+id = "OlXn_r-BrshBJxXZyp3QD"
+uri = "file://.local/outputs/-Technical--ACS-Presentation---Finnair.pdf"
+type = "pdf"
+title = "(Technical) ACS Presentation | Finnair.pdf"

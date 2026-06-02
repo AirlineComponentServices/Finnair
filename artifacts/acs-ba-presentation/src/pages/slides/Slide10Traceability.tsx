@@ -32,6 +32,11 @@ const items = [
     title: "Back to Last Operator",
     detail: "Airbus repair data requested. Previous Dent & Buckle charts included for all return cores.",
   },
+  {
+    label: "MPD TASKS",
+    title: "Maintenance Planning Document Compliance",
+    detail: "MPD tasks completed during repairs — for example, elevator tip caps and internal inspection — performed before delivery.",
+  },
 ];
 
 export default function Slide10Traceability() {
@@ -79,8 +84,8 @@ export default function Slide10Traceability() {
           </div>
         </div>
 
-        {/* Three items in a single row */}
-        <div style={{ flex: 1, display: "grid", gridTemplateColumns: "1fr 1fr 1fr", gap: "2vh 2vw" }}>
+        {/* Items grid */}
+        <div style={{ flex: 1, display: "grid", gridTemplateColumns: "1fr 1fr", gap: "2vh 2vw" }}>
           {items.map((item, i) => (
             <div
               key={i}
