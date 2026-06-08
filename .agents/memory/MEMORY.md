@@ -1,1 +1,2 @@
 - [QR codes in acs-ba-presentation](acs-qr-codes.md) — QR destination URLs live only inside the PNGs, not in code; decode them, don't guess.
+- [ACS PDF hosting & in-app viewer](acs-pdf-hosting.md) — Squarespace PDFs can't be iframed (x-frame-options); self-host under public/, modal must stopPropagation around App.tsx nav handlers.

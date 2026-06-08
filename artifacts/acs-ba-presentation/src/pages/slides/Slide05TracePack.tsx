@@ -1,3 +1,6 @@
+import { useState } from "react";
+import { PdfModal, type PdfTarget } from "@/components/PdfModal";
+
 const BP_BG: React.CSSProperties = {
   width: "100vw",
   height: "100vh",
@@ -13,8 +16,10 @@ const BP_BG: React.CSSProperties = {
 };
 
 export default function Slide05TracePack() {
+  const [pdfTarget, setPdfTarget] = useState<PdfTarget | null>(null);
   return (
     <div style={BP_BG}>
+      <PdfModal target={pdfTarget} onClose={() => setPdfTarget(null)} />
       {/* Border */}
       <div style={{ position: "absolute", top: "2vh", left: "2vw", right: "2vw", bottom: "2vh", border: "0.2vw solid #7DD3FC", boxSizing: "border-box" }}>
         <div style={{ position: "absolute", top: "1vh", left: "1vw", right: "1vw", bottom: "1vh", border: "0.1vw dashed rgba(125,211,252,0.4)", boxSizing: "border-box" }} />
@@ -75,7 +80,7 @@ export default function Slide05TracePack() {
               <span>SCAN TO VIEW FULL TRACE PACK</span>
               <span style={{ borderTop: "0.15vh solid rgba(125,211,252,0.5)", width: "3vw" }} />
             </div>
-            <a href="https://static1.squarespace.com/static/65e87d93aeba644222ecf545/t/6a06d9e416ed5d44c3f16ab6/1778833896718/Elevator+trace+-+IC10369.pdf" target="_blank" rel="noopener noreferrer" style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "1.05vw", fontWeight: 700, letterSpacing: "0.12vw", color: "#0F2537", backgroundColor: "#7DD3FC", padding: "1.1vh 2.2vw", textDecoration: "none", whiteSpace: "nowrap", position: "relative", zIndex: 5 }}>↗ OPEN TRACE PACK</a>
+            <button onClick={() => setPdfTarget({ src: import.meta.env.BASE_URL + "pdfs/elevator-trace-ic10369.pdf", title: "Sample Trace Pack — Flap Trace IC10369" })} style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "1.05vw", fontWeight: 700, letterSpacing: "0.12vw", color: "#0F2537", backgroundColor: "#7DD3FC", border: "none", cursor: "pointer", padding: "1.1vh 2.2vw", whiteSpace: "nowrap", position: "relative", zIndex: 5 }}>↗ OPEN TRACE PACK</button>
           </div>
 
           {/* Right column — what's in the pack */}

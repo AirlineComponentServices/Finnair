@@ -1,3 +1,6 @@
+import { useState } from "react";
+import { PdfModal, type PdfTarget } from "@/components/PdfModal";
+
 const BP_BG: React.CSSProperties = {
   width: "100vw",
   height: "100vh",
@@ -20,6 +23,7 @@ const items = [
     qr: "qr-rctds.png",
     qrLabel: "RCTDS — IC10369",
     url: "https://static1.squarespace.com/static/65e87d93aeba644222ecf545/t/6a06da2aa4b30041ca9e20d1/1778833965680/Elevator+-+RCTDS+IC10369+v2.pdf",
+    pdf: "pdfs/rctds-ic10369.pdf",
   },
   {
     label: "ACS STOCK",
@@ -28,6 +32,7 @@ const items = [
     qr: "qr-trace.png",
     qrLabel: "TRACE — IC10369",
     url: "https://static1.squarespace.com/static/65e87d93aeba644222ecf545/t/6a06d9e416ed5d44c3f16ab6/1778833896718/Elevator+trace+-+IC10369.pdf",
+    pdf: "pdfs/elevator-trace-ic10369.pdf",
   },
   {
     label: "RETURN CORES",
@@ -42,8 +47,10 @@ const items = [
 ];
 
 export default function Slide10Traceability() {
+  const [pdfTarget, setPdfTarget] = useState<PdfTarget | null>(null);
   return (
     <div style={BP_BG}>
+      <PdfModal target={pdfTarget} onClose={() => setPdfTarget(null)} />
       {/* Border */}
       <div style={{ position: "absolute", top: "2vh", left: "2vw", right: "2vw", bottom: "2vh", border: "0.2vw solid #7DD3FC", boxSizing: "border-box" }}>
         <div style={{ position: "absolute", top: "1vh", left: "1vw", right: "1vw", bottom: "1vh", border: "0.1vw dashed rgba(125,211,252,0.4)", boxSizing: "border-box" }} />
@@ -129,7 +136,7 @@ export default function Slide10Traceability() {
                       <img src={import.meta.env.BASE_URL + item.qr} alt={item.qrLabel} crossOrigin="anonymous" style={{ width: "13vh", height: "13vh", display: "block" }} />
                     </div>
                     <div style={{ fontSize: "0.58vw", color: "rgba(224,242,254,0.55)", letterSpacing: "0.08vw", textAlign: "center" }}>SCAN — {item.qrLabel}</div>
-                    <a href={item.url} target="_blank" rel="noopener noreferrer" style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "0.6vw", fontWeight: 700, letterSpacing: "0.08vw", color: "#0F2537", backgroundColor: "#7DD3FC", padding: "0.4vh 0.9vw", textDecoration: "none", whiteSpace: "nowrap", position: "relative", zIndex: 5 }}>↗ OPEN PDF</a>
+                    <button onClick={() => setPdfTarget({ src: import.meta.env.BASE_URL + (item.pdf ?? ""), title: item.qrLabel ?? "Document" })} style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "0.6vw", fontWeight: 700, letterSpacing: "0.08vw", color: "#0F2537", backgroundColor: "#7DD3FC", border: "none", cursor: "pointer", padding: "0.4vh 0.9vw", whiteSpace: "nowrap", position: "relative", zIndex: 5 }}>↗ OPEN PDF</button>
                   </div>
                 )}
               </div>
