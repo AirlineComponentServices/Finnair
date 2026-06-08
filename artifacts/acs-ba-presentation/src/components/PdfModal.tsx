@@ -49,11 +49,22 @@ export function PdfModal({
     const container = scrollRef.current;
     if (container) container.innerHTML = "";
 
-    const loadingTask = pdfjsLib.getDocument({ url: target.src });
+    const controller = new AbortController();
+    let pdfDoc: Awaited<
+      ReturnType<typeof pdfjsLib.getDocument>["promise"]
+    > | null = null;
 
     (async () => {
       try {
+        const resp = await fetch(target.src, { signal: controller.signal });
+        if (cancelled) return;
+        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+        const data = await resp.arrayBuffer();
+        if (cancelled) return;
+
+        const loadingTask = pdfjsLib.getDocument({ data });
         const pdf = await loadingTask.promise;
+        pdfDoc = pdf;
         if (cancelled) return;
         const host = scrollRef.current;
         if (!host) return;
@@ -94,7 +105,7 @@ export function PdfModal({
           if (pageNum === 1) setStatus("ready");
         }
       } catch (err) {
-        if (!cancelled) {
+        if (!cancelled && !(err instanceof DOMException && err.name === "AbortError")) {
           console.error("PDF render failed", err);
           setStatus("error");
         }
@@ -103,7 +114,8 @@ export function PdfModal({
 
     return () => {
       cancelled = true;
-      loadingTask.destroy().catch(() => {});
+      controller.abort();
+      pdfDoc?.destroy().catch(() => {});
     };
   }, [target]);
 
