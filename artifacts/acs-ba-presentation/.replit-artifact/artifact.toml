@@ -1,6 +1,6 @@
 kind = "slides"
 previewPath = "/acs-ba-presentation/"
-title = "ACS British Airways Presentation"
+title = "ACS Finnair Presentation"
 version = "1.0.0"
 id = "artifacts/acs-ba-presentation"
 router = "path"
