@@ -1,4 +1,10 @@
-import { useEffect } from "react";
+import { useEffect, useRef, useState } from "react";
+import * as pdfjsLib from "pdfjs-dist";
+
+pdfjsLib.GlobalWorkerOptions.workerSrc = new URL(
+  "pdfjs-dist/build/pdf.worker.min.mjs",
+  import.meta.url,
+).toString();
 
 export type PdfTarget = { src: string; title: string };
 
@@ -9,6 +15,11 @@ export function PdfModal({
   target: PdfTarget | null;
   onClose: () => void;
 }) {
+  const scrollRef = useRef<HTMLDivElement>(null);
+  const [status, setStatus] = useState<"loading" | "ready" | "error">(
+    "loading",
+  );
+
   useEffect(() => {
     if (!target) return;
     const onKey = (e: KeyboardEvent) => {
@@ -29,6 +40,72 @@ export function PdfModal({
     window.addEventListener("keydown", onKey, true);
     return () => window.removeEventListener("keydown", onKey, true);
   }, [target, onClose]);
+
+  useEffect(() => {
+    if (!target) return;
+    let cancelled = false;
+    setStatus("loading");
+
+    const container = scrollRef.current;
+    if (container) container.innerHTML = "";
+
+    const loadingTask = pdfjsLib.getDocument({ url: target.src });
+
+    (async () => {
+      try {
+        const pdf = await loadingTask.promise;
+        if (cancelled) return;
+        const host = scrollRef.current;
+        if (!host) return;
+
+        const targetWidth = Math.min(host.clientWidth - 32, 1100);
+
+        for (let pageNum = 1; pageNum <= pdf.numPages; pageNum++) {
+          const page = await pdf.getPage(pageNum);
+          if (cancelled) return;
+
+          const baseViewport = page.getViewport({ scale: 1 });
+          const scale = (targetWidth / baseViewport.width) || 1;
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          const viewport = page.getViewport({ scale });
+
+          const canvas = document.createElement("canvas");
+          canvas.width = Math.floor(viewport.width * dpr);
+          canvas.height = Math.floor(viewport.height * dpr);
+          canvas.style.width = `${Math.floor(viewport.width)}px`;
+          canvas.style.height = `${Math.floor(viewport.height)}px`;
+          canvas.style.display = "block";
+          canvas.style.margin = "0 auto 16px auto";
+          canvas.style.boxShadow = "0 0 1.5vh rgba(0,0,0,0.4)";
+          canvas.style.background = "#FFFFFF";
+
+          const ctx = canvas.getContext("2d");
+          if (!ctx) continue;
+
+          host.appendChild(canvas);
+
+          await page.render({
+            canvasContext: ctx,
+            viewport,
+            transform: dpr !== 1 ? [dpr, 0, 0, dpr, 0, 0] : undefined,
+          }).promise;
+
+          if (cancelled) return;
+          if (pageNum === 1) setStatus("ready");
+        }
+      } catch (err) {
+        if (!cancelled) {
+          console.error("PDF render failed", err);
+          setStatus("error");
+        }
+      }
+    })();
+
+    return () => {
+      cancelled = true;
+      loadingTask.destroy().catch(() => {});
+    };
+  }, [target]);
 
   if (!target) return null;
 
@@ -134,11 +211,46 @@ export function PdfModal({
           </div>
         </div>
         {/* Body */}
-        <iframe
-          src={target.src}
-          title={target.title}
-          style={{ flex: 1, width: "100%", border: "none", backgroundColor: "#525659" }}
-        />
+        <div
+          style={{
+            flex: 1,
+            position: "relative",
+            backgroundColor: "#525659",
+            overflow: "hidden",
+          }}
+        >
+          <div
+            ref={scrollRef}
+            style={{
+              position: "absolute",
+              inset: 0,
+              overflowY: "auto",
+              overflowX: "auto",
+              padding: "16px",
+              boxSizing: "border-box",
+            }}
+          />
+          {status !== "ready" && (
+            <div
+              style={{
+                position: "absolute",
+                inset: 0,
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "center",
+                pointerEvents: "none",
+                fontFamily: "'Space Grotesk', sans-serif",
+                fontSize: "0.95vw",
+                fontWeight: 700,
+                letterSpacing: "0.12vw",
+                color: status === "error" ? "#FCA5A5" : "#7DD3FC",
+                textShadow: "0 0.2vh 0.6vh rgba(0,0,0,0.6)",
+              }}
+            >
+              {status === "error" ? "FAILED TO LOAD DOCUMENT" : "LOADING DOCUMENT…"}
+            </div>
+          )}
+        </div>
       </div>
     </div>
   );
