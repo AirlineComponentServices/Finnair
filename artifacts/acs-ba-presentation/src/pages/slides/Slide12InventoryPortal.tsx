@@ -78,14 +78,12 @@ export default function Slide12InventoryPortal() {
               {/* Logins column */}
               <div style={{ flex: 1, borderRight: "0.1vw solid rgba(125,211,252,0.25)" }}>
                 <div style={{ borderBottom: "0.1vw solid rgba(125,211,252,0.3)", padding: "0.5vh 1vw", fontSize: "0.68vw", color: "#7DD3FC", letterSpacing: "0.1vw" }}>
-                  BA PORTAL LOGINS — 3 LOCATIONS
+                  FINNAIR PORTAL LOGIN
                 </div>
                 <div style={{ padding: "1.2vh 1vw", display: "flex", flexDirection: "column", gap: "1vh" }}>
 
                   {[
-                    { user: "BAEG", loc: "British Airways (Gatwick)" },
-                    { user: "BALHR", loc: "British Airways (Heathrow)" },
-                    { user: "BAMG", loc: "British Airways (Glasgow)" },
+                    { user: "Finnair", pass: "F1nn41r26", loc: "Finnair Portal Access" },
                   ].map((row, i, arr) => (
                     <div key={row.user} style={{ display: "flex", alignItems: "center", gap: "0.9vw", borderBottom: i < arr.length - 1 ? "0.1vw dashed rgba(125,211,252,0.15)" : "none", paddingBottom: i < arr.length - 1 ? "1vh" : 0 }}>
                       <div style={{ flex: 1 }}>
@@ -98,7 +96,7 @@ export default function Slide12InventoryPortal() {
                           <div style={{ width: "0.1vw", height: "3vh", backgroundColor: "rgba(125,211,252,0.3)" }} />
                           <div style={{ display: "flex", flexDirection: "column" }}>
                             <div style={{ fontSize: "0.55vw", color: "#7DD3FC", letterSpacing: "0.1vw" }}>PASSWORD</div>
-                            <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "1.05vw", fontWeight: 700, color: "#FFFFFF" }}>Airbus1</div>
+                            <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "1.05vw", fontWeight: 700, color: "#FFFFFF" }}>{row.pass}</div>
                           </div>
                         </div>
                       </div>
