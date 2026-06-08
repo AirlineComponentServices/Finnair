@@ -129,7 +129,7 @@ export default function Slide10Traceability() {
                       <img src={import.meta.env.BASE_URL + item.qr} alt={item.qrLabel} crossOrigin="anonymous" style={{ width: "13vh", height: "13vh", display: "block" }} />
                     </div>
                     <div style={{ fontSize: "0.58vw", color: "rgba(224,242,254,0.55)", letterSpacing: "0.08vw", textAlign: "center" }}>SCAN — {item.qrLabel}</div>
-                    <a href={item.url} target="_blank" rel="noopener noreferrer" style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "0.6vw", fontWeight: 700, letterSpacing: "0.08vw", color: "#0F2537", backgroundColor: "#7DD3FC", padding: "0.4vh 0.9vw", textDecoration: "none", whiteSpace: "nowrap" }}>↗ OPEN PDF</a>
+                    <a href={item.url} target="_blank" rel="noopener noreferrer" style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "0.6vw", fontWeight: 700, letterSpacing: "0.08vw", color: "#0F2537", backgroundColor: "#7DD3FC", padding: "0.4vh 0.9vw", textDecoration: "none", whiteSpace: "nowrap", position: "relative", zIndex: 5 }}>↗ OPEN PDF</a>
                   </div>
                 )}
               </div>

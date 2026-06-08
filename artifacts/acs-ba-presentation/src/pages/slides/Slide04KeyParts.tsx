@@ -110,7 +110,7 @@ export default function Slide04KeyParts() {
                   <img src={import.meta.env.BASE_URL + part.qr} alt={`${part.title} SV photos QR`} crossOrigin="anonymous" style={{ width: "11vh", height: "11vh", display: "block" }} />
                 </div>
                 <div style={{ fontSize: "0.6vw", color: "rgba(224,242,254,0.55)", letterSpacing: "0.1vw" }}>SCAN — SV PHOTOS</div>
-                <a href={part.url} target="_blank" rel="noopener noreferrer" style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "0.62vw", fontWeight: 700, letterSpacing: "0.08vw", color: "#0F2537", backgroundColor: "#7DD3FC", padding: "0.4vh 0.9vw", textDecoration: "none", whiteSpace: "nowrap" }}>↗ OPEN PHOTOS</a>
+                <a href={part.url} target="_blank" rel="noopener noreferrer" style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "0.62vw", fontWeight: 700, letterSpacing: "0.08vw", color: "#0F2537", backgroundColor: "#7DD3FC", padding: "0.4vh 0.9vw", textDecoration: "none", whiteSpace: "nowrap", position: "relative", zIndex: 5 }}>↗ OPEN PHOTOS</a>
               </div>
             </div>
           ))}

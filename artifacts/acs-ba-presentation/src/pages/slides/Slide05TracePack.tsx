@@ -75,7 +75,7 @@ export default function Slide05TracePack() {
               <span>SCAN TO VIEW FULL TRACE PACK</span>
               <span style={{ borderTop: "0.15vh solid rgba(125,211,252,0.5)", width: "3vw" }} />
             </div>
-            <a href="https://static1.squarespace.com/static/65e87d93aeba644222ecf545/t/6a06d9e416ed5d44c3f16ab6/1778833896718/Elevator+trace+-+IC10369.pdf" target="_blank" rel="noopener noreferrer" style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "1.05vw", fontWeight: 700, letterSpacing: "0.12vw", color: "#0F2537", backgroundColor: "#7DD3FC", padding: "1.1vh 2.2vw", textDecoration: "none", whiteSpace: "nowrap" }}>↗ OPEN TRACE PACK</a>
+            <a href="https://static1.squarespace.com/static/65e87d93aeba644222ecf545/t/6a06d9e416ed5d44c3f16ab6/1778833896718/Elevator+trace+-+IC10369.pdf" target="_blank" rel="noopener noreferrer" style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "1.05vw", fontWeight: 700, letterSpacing: "0.12vw", color: "#0F2537", backgroundColor: "#7DD3FC", padding: "1.1vh 2.2vw", textDecoration: "none", whiteSpace: "nowrap", position: "relative", zIndex: 5 }}>↗ OPEN TRACE PACK</a>
           </div>
 
           {/* Right column — what's in the pack */}
