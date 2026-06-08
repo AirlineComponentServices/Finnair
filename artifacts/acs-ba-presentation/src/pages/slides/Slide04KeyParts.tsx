@@ -13,9 +13,9 @@ const BP_BG: React.CSSProperties = {
 };
 
 const parts = [
-  { num: "01", title: "Elevators", ata: "ATA 55-20", class: "Flight Control Surface", qr: "qr-part-01.png" },
-  { num: "02", title: "Rudders", ata: "ATA 55-40", class: "Flight Control Surface", qr: "qr-part-02.png" },
-  { num: "03", title: "Pylon Fairings", ata: "ATA 54-50", class: "Nacelle / Structure", qr: "qr-part-03.png" },
+  { num: "01", title: "Elevators", ata: "ATA 55-20", class: "Flight Control Surface", qr: "qr-part-01.png", url: "https://static1.squarespace.com/static/65e87d93aeba644222ecf545/t/6a06dc4f9a432c11630f2276/1778834513045/SVS+PHOTOS+W17031+ACS.PDF" },
+  { num: "02", title: "Rudders", ata: "ATA 55-40", class: "Flight Control Surface", qr: "qr-part-02.png", url: "https://static1.squarespace.com/static/65e87d93aeba644222ecf545/t/6a06dc795065b52b54b017aa/1778834554932/R105121+SVPHOTOS.pdf" },
+  { num: "03", title: "Pylon Fairings", ata: "ATA 54-50", class: "Nacelle / Structure", qr: "qr-part-03.png", url: "https://static1.squarespace.com/static/65e87d93aeba644222ecf545/t/6a06dc9e579b20077eb6bd65/1778834591049/IMAGES+W14166+ACS.PDF" },
 ].slice(0, 3);
 
 export default function Slide04KeyParts() {
@@ -109,7 +109,8 @@ export default function Slide04KeyParts() {
                 <div style={{ padding: "0.5vw", backgroundColor: "#FFFFFF", border: "0.1vw solid #7DD3FC" }}>
                   <img src={import.meta.env.BASE_URL + part.qr} alt={`${part.title} SV photos QR`} crossOrigin="anonymous" style={{ width: "11vh", height: "11vh", display: "block" }} />
                 </div>
-                <div style={{ fontSize: "0.65vw", color: "#7DD3FC", letterSpacing: "0.1vw" }}>SCAN — SV PHOTOS</div>
+                <div style={{ fontSize: "0.6vw", color: "rgba(224,242,254,0.55)", letterSpacing: "0.1vw" }}>SCAN — SV PHOTOS</div>
+                <a href={part.url} target="_blank" rel="noopener noreferrer" style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "0.62vw", fontWeight: 700, letterSpacing: "0.08vw", color: "#0F2537", backgroundColor: "#7DD3FC", padding: "0.4vh 0.9vw", textDecoration: "none", whiteSpace: "nowrap" }}>↗ OPEN PHOTOS</a>
               </div>
             </div>
           ))}

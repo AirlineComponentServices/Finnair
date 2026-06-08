@@ -13,8 +13,8 @@ const BP_BG: React.CSSProperties = {
 };
 
 const parts = [
-  { num: "04", title: "Inboard Flaps", ata: "ATA 57", class: "High-Lift Device", qr: "qr-part-04.png" },
-  { num: "05", title: "Outboard Flaps", ata: "ATA 57", class: "High-Lift Device", qr: "qr-part-05.png" },
+  { num: "04", title: "Inboard Flaps", ata: "ATA 57", class: "High-Lift Device", qr: "qr-part-04.png", url: "https://static1.squarespace.com/static/65e87d93aeba644222ecf545/t/6a0b14035fee870a2529d7be/1779110917010/R104891+SVS+IMAGES+W17215+ACS.PDF" },
+  { num: "05", title: "Outboard Flaps", ata: "ATA 57", class: "High-Lift Device", qr: "qr-part-05.png", url: "https://static1.squarespace.com/static/65e87d93aeba644222ecf545/t/6a06dd88cf37306c3344e0bf/1778834826485/SV+PHOTOS+R105026+SV+PHOTOS.PDF" },
 ];
 
 export default function Slide04bKeyPartsContd() {
@@ -108,7 +108,8 @@ export default function Slide04bKeyPartsContd() {
                 <div style={{ padding: "0.5vw", backgroundColor: "#FFFFFF", border: "0.1vw solid #7DD3FC" }}>
                   <img src={import.meta.env.BASE_URL + part.qr} alt={`${part.title} SV photos QR`} crossOrigin="anonymous" style={{ width: "18vh", height: "18vh", display: "block" }} />
                 </div>
-                <div style={{ fontSize: "0.7vw", color: "#7DD3FC", letterSpacing: "0.1vw" }}>SCAN — SV PHOTOS</div>
+                <div style={{ fontSize: "0.65vw", color: "rgba(224,242,254,0.55)", letterSpacing: "0.1vw" }}>SCAN — SV PHOTOS</div>
+                <a href={part.url} target="_blank" rel="noopener noreferrer" style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "0.68vw", fontWeight: 700, letterSpacing: "0.08vw", color: "#0F2537", backgroundColor: "#7DD3FC", padding: "0.5vh 1vw", textDecoration: "none", whiteSpace: "nowrap" }}>↗ OPEN PHOTOS</a>
               </div>
             </div>
           ))}

@@ -114,6 +114,7 @@ export default function Slide12InventoryPortal() {
                   <img src={import.meta.env.BASE_URL + "qr-portal-login.png"} alt="Portal Login QR" crossOrigin="anonymous" style={{ width: "9vw", height: "9vw", display: "block" }} />
                 </div>
                 <div style={{ fontSize: "0.55vw", color: "rgba(224,242,254,0.6)", textAlign: "center", letterSpacing: "0.05vw", lineHeight: 1.3 }}>inventoryportal.<br/>airlinecomponentservices.com</div>
+                <a href="https://inventoryportal.airlinecomponentservices.com/login" target="_blank" rel="noopener noreferrer" style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "0.62vw", fontWeight: 700, letterSpacing: "0.08vw", color: "#0F2537", backgroundColor: "#7DD3FC", padding: "0.4vh 0.9vw", textDecoration: "none", whiteSpace: "nowrap" }}>↗ OPEN PORTAL</a>
               </div>
             </div>
 

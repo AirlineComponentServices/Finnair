@@ -70,11 +70,12 @@ export default function Slide05TracePack() {
                 <img src={import.meta.env.BASE_URL + "qr-trace.png"} alt="Trace Pack QR" crossOrigin="anonymous" style={{ width: "38vh", height: "38vh", display: "block" }} />
               </div>
             </div>
-            <div style={{ display: "flex", alignItems: "center", gap: "1vw", fontSize: "0.95vw", color: "#7DD3FC", letterSpacing: "0.15vw", fontFamily: "'Space Grotesk', sans-serif", fontWeight: 600 }}>
-              <span style={{ borderTop: "0.15vh solid #7DD3FC", width: "3vw" }} />
+            <div style={{ display: "flex", alignItems: "center", gap: "1vw", fontSize: "0.9vw", color: "rgba(224,242,254,0.55)", letterSpacing: "0.15vw", fontFamily: "'Space Grotesk', sans-serif", fontWeight: 600 }}>
+              <span style={{ borderTop: "0.15vh solid rgba(125,211,252,0.5)", width: "3vw" }} />
               <span>SCAN TO VIEW FULL TRACE PACK</span>
-              <span style={{ borderTop: "0.15vh solid #7DD3FC", width: "3vw" }} />
+              <span style={{ borderTop: "0.15vh solid rgba(125,211,252,0.5)", width: "3vw" }} />
             </div>
+            <a href="https://static1.squarespace.com/static/65e87d93aeba644222ecf545/t/6a06d9e416ed5d44c3f16ab6/1778833896718/Elevator+trace+-+IC10369.pdf" target="_blank" rel="noopener noreferrer" style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "1.05vw", fontWeight: 700, letterSpacing: "0.12vw", color: "#0F2537", backgroundColor: "#7DD3FC", padding: "1.1vh 2.2vw", textDecoration: "none", whiteSpace: "nowrap" }}>↗ OPEN TRACE PACK</a>
           </div>
 
           {/* Right column — what's in the pack */}

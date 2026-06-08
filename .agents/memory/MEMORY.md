@@ -1,0 +1,1 @@
+- [QR codes in acs-ba-presentation](acs-qr-codes.md) — QR destination URLs live only inside the PNGs, not in code; decode them, don't guess.
