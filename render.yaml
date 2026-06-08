@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: acs-ba-presentation
+    runtime: static
+    buildCommand: corepack enable && pnpm install --frozen-lockfile && BASE_PATH=/ PORT=3000 pnpm --filter @workspace/acs-ba-presentation run build
+    staticPublishPath: artifacts/acs-ba-presentation/dist/public
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html

@@ -48,3 +48,9 @@ id = "OlXn_r-BrshBJxXZyp3QD"
 uri = "file://.local/outputs/-Technical--ACS-Presentation---Finnair.pdf"
 type = "pdf"
 title = "(Technical) ACS Presentation | Finnair.pdf"
+
+[[outputs]]
+id = "tX5JJAhd-52qzXECaXhxO"
+uri = "file://.local/outputs/-Technical--ACS-Presentation---Finnair.pptx"
+type = "slides"
+title = "(Technical) ACS Presentation | Finnair.pptx"
